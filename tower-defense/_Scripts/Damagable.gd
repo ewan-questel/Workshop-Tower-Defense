@@ -7,8 +7,7 @@ extends Node
 func _ready() -> void:
 	pass # Replace with function body.
 
-func _takeDamage(dmg):
-	if Area3D 
+func _takeDamage(dmg): 
 	pass
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
