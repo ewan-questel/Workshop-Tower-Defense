@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://0cwlgdasf730"]
+
+[ext_resource type="Script" uid="uid://dmmyidrdgmrs5" path="res://_Scripts/WaveScripts/spawner.gd" id="1_acc0h"]
+
+[node name="Spawner" type="Node3D" unique_id=107779398]
+script = ExtResource("1_acc0h")
+
+[node name="Timer" type="Timer" parent="." unique_id=1053112741]
+wait_time = 10.0
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

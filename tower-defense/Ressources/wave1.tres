@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="WaveResource" format=3 uid="uid://uqyrpwn6sp7t"]
+
+[ext_resource type="PackedScene" uid="uid://bi2yll583tc4l" path="res://_Scenes/SpawnerScenes/mob001.tscn" id="1_lhagg"]
+[ext_resource type="Script" uid="uid://ehgglhqb3qg2" path="res://_Scripts/WaveScripts/WaveRessource.gd" id="1_s25mq"]
+[ext_resource type="PackedScene" uid="uid://vxl1uuxfi632" path="res://_Scenes/SpawnerScenes/mob002.tscn" id="2_mb5sr"]
+
+[resource]
+script = ExtResource("1_s25mq")
+mobAmount = Dictionary[PackedScene, int]({
+ExtResource("1_lhagg"): 20,
+ExtResource("2_mb5sr"): 20
+})
+mobSpawnRate = 8
+waveCooldownAmount = 50.0
+metadata/_custom_type_script = "uid://ehgglhqb3qg2"
