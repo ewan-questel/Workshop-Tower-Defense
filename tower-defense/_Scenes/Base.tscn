@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bwwmdm4o22707"]
+
+[ext_resource type="Script" uid="uid://dbm8mcclk2g0b" path="res://_Scripts/Base.gd" id="1_8ds3o"]
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_iqmiw"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7oqxs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7oqxs"]
+
+[node name="Base" type="CharacterBody3D" unique_id=1824806014]
+script = ExtResource("1_8ds3o")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=145680572]
+shape = SubResource("CapsuleShape3D_7oqxs")
+
+[node name="Damageable" type="CharacterBody3D" parent="." unique_id=1389149338]
+script = ExtResource("2_iqmiw")
+metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Damageable" unique_id=2105715825]
+shape = SubResource("BoxShape3D_7oqxs")
