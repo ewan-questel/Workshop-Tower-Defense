@@ -14,13 +14,9 @@ func _takeDamage(dmg):
 	if collision :
 		hp = hp - dmg
 		pass
-		
+
 func _on_death() -> void:
 	if hp == 0:
 		queue_free()
 	pass # Replace with function body.
-
-
-func _on_hp_change() -> void:
-	
-	pass # Replace with function body.
+ 

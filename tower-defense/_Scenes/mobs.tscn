@@ -1,16 +1,12 @@
 [gd_scene format=3 uid="uid://b3p30nikrm20e"]
 
-[ext_resource type="Script" uid="uid://8capwb75di17" path="res://_Scripts/mob.gd" id="1_mcmy7"]
+[ext_resource type="Script" uid="uid://dcup47ktf02y0" path="res://_Scripts/mob.gd" id="1_mcmy7"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_62f88"]
-size = Vector3(1.0888672, 1, 1)
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
 
-[node name="Mobs" type="Node3D" unique_id=2097321033]
-
-[node name="Area3D" type="Area3D" parent="." unique_id=1027252188]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.07697725)
+[node name="Mobs" type="CharacterBody3D" unique_id=1041106381]
 script = ExtResource("1_mcmy7")
+metadata/_custom_type_script = "uid://dcup47ktf02y0"
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1517285486]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.044433594, 0, 0)
-shape = SubResource("BoxShape3D_62f88")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=614242232]
+shape = SubResource("BoxShape3D_kvad8")

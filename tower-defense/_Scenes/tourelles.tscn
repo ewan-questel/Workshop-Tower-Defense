@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://cgd8v52c4aer5"]
+
+[ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="1_jo237"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+
+[node name="Tourelles" type="Node3D" unique_id=1419036821]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=923854595]
+script = ExtResource("1_jo237")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=195967619]
+shape = SubResource("BoxShape3D_kvad8")
+
+[connection signal="Destroyed" from="CharacterBody3D" to="CharacterBody3D" method="_on_destroyed"]
