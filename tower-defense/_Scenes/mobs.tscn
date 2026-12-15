@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b3p30nikrm20e"]
+
+[ext_resource type="Script" uid="uid://dcup47ktf02y0" path="res://_Scripts/mob.gd" id="1_mcmy7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+
+[node name="Mobs" type="CharacterBody3D" unique_id=1041106381]
+script = ExtResource("1_mcmy7")
+metadata/_custom_type_script = "uid://dcup47ktf02y0"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=614242232]
+shape = SubResource("BoxShape3D_kvad8")
