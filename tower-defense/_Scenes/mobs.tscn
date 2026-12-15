@@ -10,3 +10,5 @@ metadata/_custom_type_script = "uid://dcup47ktf02y0"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=614242232]
 shape = SubResource("BoxShape3D_kvad8")
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=1256397216]
