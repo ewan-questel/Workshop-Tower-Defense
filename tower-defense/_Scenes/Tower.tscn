@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bxfd1sxx58qy4"]
+
+[ext_resource type="Script" uid="uid://e85b6hm3bn3p" path="res://_Scripts/Tower.gd" id="1_enmvf"]
+
+[node name="Tower" type="Node3D" unique_id=425208571]
+script = ExtResource("1_enmvf")
