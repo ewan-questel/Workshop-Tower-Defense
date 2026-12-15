@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://qintkpg2aemc"]
+
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damagable.gd" id="1_62f88"]
+
+[node name="Damagable" type="Node3D" unique_id=496058258]
+script = ExtResource("1_62f88")
+
+[connection signal="Death" from="." to="." method="_on_death"]
+[connection signal="HpChange" from="." to="." method="_on_hp_change"]
