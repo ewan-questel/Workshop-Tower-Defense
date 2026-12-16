@@ -9,5 +9,6 @@ mobAmount = Dictionary[PackedScene, int]({
 ExtResource("1_g6721"): 30
 })
 mobSpawnRate = 5
+spawnerAmount = 1
 waveCooldownAmount = 50.0
 metadata/_custom_type_script = "uid://ehgglhqb3qg2"

@@ -1,42 +1,31 @@
 extends Node3D
 class_name Spawner
 
+var spawnerCoord : Vector3
+
 var mobList : Array
 var timer : Timer
 @export var spawnerTimer : float = 5.0
 var spawnRate : int
-
 var mobsToSpawn : Array
 
-var testList : Array = [{"Soldier": 6},{"Archer": 8}]
+@export var spawnRadius : int = 5
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	mobsToSpawn = prepareMobList(testList)
-	# print(mobsToSpawn)
+	spawnerCoord = self.global_position
+	mobsToSpawn = prepareMobList(mobsToSpawn)
 	timer = $Timer
 	prepapreTimer()
-
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 
 func prepareMobList(mobList) -> Array:
 	var mobSquadron : Array
 	
-	# print(mobList) // gets the mob slice from the WaveManager
 	for i in range(mobList.size()) :
-		# print(mobList[i]) // gets the single enemy type
 		for key in mobList[i]:
-			# print(key) 				// gets the enemy type name 
-			# print(mobList[i][key])	// gets the enemy type amount
 			for x in range(mobList[i][key]):
 				mobSquadron.append(key)
-				# print("New Enemy type! It's a ", key) // the enemy is appended to the new list
-	# print(mobSquadron) // total list of units for this spawner
 	mobSquadron.shuffle()
-	print(mobSquadron)
 	return mobSquadron
 
 func prepapreTimer():
@@ -45,16 +34,26 @@ func prepapreTimer():
 	self.timer.autostart = true
 
 func spawn(mobsToSpawn, spawnRate):
-	if mobsToSpawn.size() > 0 :
+	if mobsToSpawn.size() > 0 :			# If there are still mobs in the list of mobs to spawn
+		spawnRate = min(spawnRate, mobsToSpawn.size())
 		for i in range(spawnRate):
-			if i != null :
-				var newTroop = mobsToSpawn.pop_back()
-				print(newTroop)
-	else :
+			var newTroop = mobsToSpawn.pop_back()
+			var newTroopInstance = newTroop.instantiate()
+			get_tree().root.add_child(newTroopInstance)
+			
+			var randomVector = createRandomVectorPosition()
+			newTroopInstance.position = spawnerCoord + randomVector
+	else :				# If the spawner is empty
 		print("Spawner empty. Destroying spawner.")
 		queue_free()
 	pass
 
+func createRandomVectorPosition():
+	var randomAngle = randf_range(0, 2 * PI)
+	var newVector = Vector3(cos(randomAngle), 0, sin(randomAngle)) * randf_range(0, 1) * spawnRadius
+	
+	return newVector
+
 func _on_timer_timeout() -> void:
-	spawn(mobsToSpawn, 5)
-	pass # Replace with function body.
+	spawn(mobsToSpawn, spawnRate)
+	pass

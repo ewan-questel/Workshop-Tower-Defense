@@ -1,3 +1,8 @@
 [gd_scene format=3 uid="uid://vxl1uuxfi632"]
 
+[sub_resource type="CylinderMesh" id="CylinderMesh_ingew"]
+
 [node name="Mob002" type="Node3D" unique_id=449748646]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=886079938]
+mesh = SubResource("CylinderMesh_ingew")

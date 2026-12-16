@@ -7,9 +7,10 @@
 [resource]
 script = ExtResource("1_s25mq")
 mobAmount = Dictionary[PackedScene, int]({
-ExtResource("1_lhagg"): 20,
+ExtResource("1_lhagg"): 10,
 ExtResource("2_mb5sr"): 20
 })
-mobSpawnRate = 8
+mobSpawnRate = 2
+spawnerAmount = 3
 waveCooldownAmount = 50.0
 metadata/_custom_type_script = "uid://ehgglhqb3qg2"
