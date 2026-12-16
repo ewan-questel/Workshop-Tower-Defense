@@ -13,11 +13,9 @@ script = ExtResource("1_sujml")
 
 [node name="Tourelles" parent="." unique_id=1419036821 instance=ExtResource("2_7k0l4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.27, 0, -4.286)
-visible = false
 
 [node name="Tourelles2" parent="." unique_id=1300813124 instance=ExtResource("2_7k0l4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.862, 0, -1.473)
-visible = false
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1195242110]
 transform = Transform3D(0.99845386, 0, 0.055587053, 0, 1, 0, -0.055587053, 0, 0.99845386, 1.3575411, 1.0124946, 4.601715)

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="1_nnhky"]
 [ext_resource type="PackedScene" uid="uid://cd8f3n3iwxvj6" path="res://_Scenes/Damageable.tscn" id="3_f1lmv"]
 [ext_resource type="PackedScene" uid="uid://bbxtjjhtmwl3w" path="res://_Scenes/AttackBehavior.tscn" id="3_nnhky"]
+[ext_resource type="PackedScene" uid="uid://kp0uf1wxfk73" path="res://_Scenes/exemple_particle.tscn" id="4_sicxd"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_kvad8"]
 
@@ -26,10 +27,13 @@ shape = SubResource("BoxShape3D_kvad8")
 HP = 0
 
 [node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("3_nnhky")]
-damage = 20
-attack_speed = 5
+damage = 50
+attack_speed = 200
 
 [node name="CollisionShape3D" parent="AttackBehavior/Area3D" parent_id_path=PackedInt32Array(1803615014, 300022010) index="0" unique_id=1552289051]
 shape = SubResource("CylinderShape3D_sicxd")
+
+[node name="GPUParticles3D" parent="." unique_id=753606957 instance=ExtResource("4_sicxd")]
+lifetime = 15.0
 
 [editable path="AttackBehavior"]
