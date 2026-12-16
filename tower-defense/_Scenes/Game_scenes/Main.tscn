@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://buk4pb1a7h1hb"]
+
+[ext_resource type="PackedScene" uid="uid://bwwmdm4o22707" path="res://_Scenes/Game_scenes/Base.tscn" id="1_pj7om"]
+[ext_resource type="PackedScene" uid="uid://civbd5klvepas" path="res://_Scenes/Mobs/Mecha.tscn" id="2_ene1h"]
+[ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="3_y34cy"]
+
+[node name="Main" type="Node3D" unique_id=1615373763]
+
+[node name="Base" parent="." unique_id=21224582 instance=ExtResource("1_pj7om")]
+
+[node name="Mecha2" parent="." unique_id=930717523 instance=ExtResource("2_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.630841, 0, -19.432158)
+
+[node name="Mecha3" parent="." unique_id=1531349185 instance=ExtResource("2_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.900769, 0, -13.219652)
+
+[node name="Mitraillette" parent="." unique_id=1419036821 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5395823, 0, -6.777731)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=566476318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25139904, 1.4307461, 5.118938)
+
+[editable path="Mitraillette"]
+[editable path="Mitraillette/AttackBehavior"]

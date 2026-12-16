@@ -2,16 +2,16 @@ extends Node3D
 class_name AttackBehavior
 
 @export var damage : int = 1
-@export var attack_speed = 1
+@export var attack_speed = 1.0
+@export var particle_projectile : GPUParticles3D
 @onready var attack_timer : Timer = $Timer
 var current_target : Damageable 
 signal on_attack_started()
 signal on_attack_finished()
 
 func attack(target : Damageable):
-	var particle : GPUParticles3D= $"../GPUParticles3D"
-	particle.emitting = true
-	particle.process_material.set("direction", current_target.global_position - global_position)
+	particle_projectile.emitting = true
+	particle_projectile.process_material.set("direction", current_target.global_position - global_position)
 	on_attack_started.emit()
 	target.take_damage(damage)
 	attack_timer.start()
@@ -35,6 +35,7 @@ func _process(delta: float) -> void:
 
 
 func _on_3d_body_detected(body: Node3D) -> void:
+	print("AGHAGHAGA", body.name)
 	if current_target : return
 	var bodyChildren : Array[Node] = body.get_children()
 	for child in bodyChildren : 
