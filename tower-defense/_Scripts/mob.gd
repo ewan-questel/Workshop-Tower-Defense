@@ -1,14 +1,23 @@
 extends CharacterBody3D
-class_name mob
 
 @export var points : int = 100
-@export var moveSpeed : int = 300
-@export var basePosition = 0
-var base : CharacterBody3D
+@export var moveSpeed : int = 5
+@onready var BasePosition =$"../Base"
+@onready var Base = get_parent().get_parent().get_node("Base")
+
+func _ready() -> void:
+
+	print(Base)
+	pass
 
 func _physics_process(delta: float) -> void:
-	var basePosition = base.global_position
-	var mobPosition = self.global_position
-	var direction = basePosition - mobPosition
-	move_and_collide(direction * moveSpeed)
-	pass
+	var direction = (Base.global_position - global_position).normalized() * moveSpeed
+	direction = direction.clampf(0, (Base.global_position - global_position).length())
+	velocity = direction
+	move_and_slide()
+
+
+
+func _on_damageable_on_death() -> void:
+	queue_free()
+	pass # Replace with function body.
