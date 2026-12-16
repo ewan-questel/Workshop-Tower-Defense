@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="Tower Defense"
+run/main_scene="uid://buk4pb1a7h1hb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://_Assets/icon.svg"
+
+[autoload]
+
+Base="*uid://bwwmdm4o22707"
 
 [display]
 
@@ -32,6 +37,7 @@ folder_colors={
 3d_physics/layer_1="AttackRange"
 3d_physics/layer_2="Ennemy"
 3d_physics/layer_3="Tourelle"
+3d_physics/layer_4="Base"
 
 [physics]
 
