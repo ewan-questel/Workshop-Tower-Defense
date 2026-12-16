@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bqosp8tg8gfl6"]
+
+[ext_resource type="PackedScene" uid="uid://gpu4qv72t2pw" path="res://3D_Assets/Props/Buissons/BUISSON1.glb" id="1_u7ht4"]
+
+[node name="BUISSON12" unique_id=2042730634 instance=ExtResource("1_u7ht4")]
+
+[node name="BUISSON1" parent="." index="0" unique_id=1899142742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.002682805, 0, 0)

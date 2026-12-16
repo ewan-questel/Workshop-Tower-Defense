@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cwdujhl20o0ce"]
+
+[ext_resource type="PackedScene" uid="uid://cvb3da6niascw" path="res://3D_Assets/Props/Buissons/BUISSON2.glb" id="1_seryb"]
+
+[node name="BUISSON2" unique_id=243341365 instance=ExtResource("1_seryb")]
+
+[node name="BAIE1" parent="." index="0" unique_id=1697952807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3446472, -0.01564713, -0.13148016)
+
+[node name="BAIE2" parent="." index="1" unique_id=1477430327]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8396434, -0.106939614, -0.24451083)
+
+[node name="BAIE3" parent="." index="2" unique_id=1766921298]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0349374, -0.03758103, -0.009111956)
+
+[node name="BUISSON" parent="." index="3" unique_id=193566675]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.05921167, -0.10601396, -0.020882994)
+
+[node name="BUISSON_001" parent="." index="4" unique_id=1823631660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.052068055, -0.07761261, -0.17137292)

@@ -22,6 +22,7 @@ window/stretch/aspect="expand"
 [file_customization]
 
 folder_colors={
+"res://3D_Assets/": "orange",
 "res://_Assets/": "red",
 "res://_Scenes/": "green",
 "res://_Scripts/": "purple"
