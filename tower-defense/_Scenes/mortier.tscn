@@ -28,8 +28,12 @@ HP = 0
 
 [node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("3_nnhky")]
 damage = 20
+attack_speed = 3
 
-[node name="CollisionShape3D" parent="AttackBehavior/Area3D" parent_id_path=PackedInt32Array(1803615014, 300022010) index="0" unique_id=1552289051]
+[node name="Area3D" parent="AttackBehavior" index="0" unique_id=300022010]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15354729, 0, 0)
+
+[node name="CollisionShape3D" parent="AttackBehavior/Area3D" index="0" unique_id=1552289051]
 shape = SubResource("CylinderShape3D_sicxd")
 
 [node name="GPUParticles3D" parent="." unique_id=753606957 instance=ExtResource("4_sicxd")]

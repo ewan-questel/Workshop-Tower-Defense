@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cd8f3n3iwxvj6" path="res://_Scenes/Damageable.tscn" id="3_2ytp7"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+size = Vector3(1.1298828, 1, 1)
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_7oqxs"]
 
@@ -52,6 +53,7 @@ script = ExtResource("1_jo237")
 script = ExtResource("1_jo237")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=195967619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.064941406, 0, 0)
 shape = SubResource("BoxShape3D_kvad8")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D/CollisionShape3D" unique_id=732588518]
@@ -63,6 +65,7 @@ script = ExtResource("2_2ytp7")
 damage = 10
 
 [node name="Area3D" type="Area3D" parent="AttackBehavior" unique_id=300022010]
+transform = Transform3D(1, -5.400125e-12, 0, -3.041123e-11, 1.0000001, -5.820766e-11, 5.820766e-11, -5.820766e-11, 1, -0.073687464, 9.870529e-05, -6.149133e-05)
 collision_mask = 2
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="AttackBehavior/Area3D" unique_id=1552289051]
@@ -71,7 +74,6 @@ shape = SubResource("CylinderShape3D_rwbl6")
 
 [node name="Timer" type="Timer" parent="AttackBehavior" unique_id=1208181495]
 wait_time = 1.5
-one_shot = true
 
 [node name="Damageable" parent="." unique_id=310221835 instance=ExtResource("3_2ytp7")]
 
