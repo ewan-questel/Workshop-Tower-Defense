@@ -1,7 +1,6 @@
 extends Node3D
-class_name Tourelle
+class_name tourelle
 
-var targetClasses : Array = [Mobs]
 var towerLevel : int = 200
 signal Destroyed
 
