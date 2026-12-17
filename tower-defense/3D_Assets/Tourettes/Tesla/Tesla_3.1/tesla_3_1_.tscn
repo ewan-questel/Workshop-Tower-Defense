@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://b3wfui0a7vte"]
+
+[ext_resource type="PackedScene" uid="uid://tydik0xdxv65" path="res://3D_Assets/Tourettes/Tesla/Tesla_3.1/Tesla_3.1 .glb" id="1_tljjn"]
+
+[node name="Tesla_3_1 " unique_id=1721503677 instance=ExtResource("1_tljjn")]
