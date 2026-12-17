@@ -3,23 +3,27 @@
 [ext_resource type="Script" uid="uid://dbm8mcclk2g0b" path="res://_Scripts/Base.gd" id="1_8ds3o"]
 [ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_iqmiw"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_7oqxs"]
-
 [sub_resource type="BoxMesh" id="BoxMesh_7oqxs"]
 size = Vector3(1, 0.53759766, 1)
 
-[node name="Base" type="Node3D" unique_id=21224582]
+[sub_resource type="BoxShape3D" id="BoxShape3D_7oqxs"]
+size = Vector3(2.1798096, 1, 1.8114624)
+
+[node name="Base" type="StaticBody3D" unique_id=1775123182]
+collision_layer = 8
+collision_mask = 2
 script = ExtResource("1_8ds3o")
 metadata/_custom_type_script = "uid://dbm8mcclk2g0b"
 
-[node name="Damageable" type="CharacterBody3D" parent="." unique_id=1389149338]
+[node name="Damageable" type="Node3D" parent="." unique_id=1188697429]
 script = ExtResource("2_iqmiw")
+HP = 50
 metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Damageable" unique_id=2105715825]
-transform = Transform3D(2.4280593, 0, 0, 0, 0.43639016, 0, 0, 0, 1.5782022, 0, -0.15716127, 0)
-shape = SubResource("BoxShape3D_7oqxs")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1572597942]
 transform = Transform3D(2.3420773, 0, 0, 0, 1, 0, 0, 0, 1.4492974, 0, -0.23120117, 0)
 mesh = SubResource("BoxMesh_7oqxs")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2105715825]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08770752, -0.15716127, 0.034576416)
+shape = SubResource("BoxShape3D_7oqxs")

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="1_p3kv1"]
 [ext_resource type="PackedScene" uid="uid://bbxtjjhtmwl3w" path="res://_Scenes/Game_scenes/AttackBehavior.tscn" id="2_ey3a7"]
+[ext_resource type="Script" uid="uid://bde0x651vrvnb" path="res://_Scripts/particle_starter.gd" id="2_hvyoo"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
 
@@ -14,6 +15,9 @@ material = SubResource("StandardMaterial3D_01umn")
 vertex_color_use_as_albedo = true
 albedo_color = Color(1, 1, 0, 1)
 
+[sub_resource type="BoxMesh" id="BoxMesh_7oqxs"]
+size = Vector3(1, 1, 2.1727295)
+
 [sub_resource type="Gradient" id="Gradient_dsnph"]
 colors = PackedColorArray(1, 0, 1, 1, 1, 1, 1, 1)
 
@@ -21,6 +25,7 @@ colors = PackedColorArray(1, 0, 1, 1, 1, 1, 1, 1)
 gradient = SubResource("Gradient_dsnph")
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ous7h"]
+direction = Vector3(0, 0, 1)
 spread = 0.0
 initial_velocity_min = 25.0
 initial_velocity_max = 25.0
@@ -29,6 +34,7 @@ scale_min = 5.0
 scale_max = 5.0
 color = Color(1, 0, 1, 1)
 color_ramp = SubResource("GradientTexture1D_co7r7")
+collision_mode = 2
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rwbl6"]
 vertex_color_use_as_albedo = true
@@ -54,18 +60,26 @@ shape = SubResource("BoxShape3D_kvad8")
 mesh = SubResource("CylinderMesh_7oqxs")
 surface_material_override/0 = SubResource("StandardMaterial3D_mv3dg")
 
-[node name="GPUParticles3D" type="GPUParticles3D" parent="CharacterBody3D" unique_id=963077265]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D/MeshInstance3D" unique_id=122277124 node_paths=PackedStringArray("particle")]
+transform = Transform3D(0.82574284, 0, -0.56404674, 0, 1, 0, 0.56404674, 0, 0.82574284, 0, 1.574, 0)
+mesh = SubResource("BoxMesh_7oqxs")
+script = ExtResource("2_hvyoo")
+particle = NodePath("GPUParticles3D")
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="CharacterBody3D/MeshInstance3D/MeshInstance3D" unique_id=963077265]
 emitting = false
 amount = 1
 lifetime = 0.55
 one_shot = true
+local_coords = true
 process_material = SubResource("ParticleProcessMaterial_ous7h")
 draw_pass_1 = SubResource("SphereMesh_7oqxs")
 
-[node name="AttackBehavior" parent="." unique_id=1803615014 node_paths=PackedStringArray("particle_projectile") instance=ExtResource("2_ey3a7")]
-attack_speed = 0.5
-particle_projectile = NodePath("../CharacterBody3D/GPUParticles3D")
+[node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("2_ey3a7")]
+attack_speed = 0.6
 
 [connection signal="Destroyed" from="CharacterBody3D" to="CharacterBody3D" method="_on_destroyed"]
+[connection signal="on_attack_started" from="AttackBehavior" to="CharacterBody3D/MeshInstance3D/MeshInstance3D" method="start_particle"]
+[connection signal="on_target_selected" from="AttackBehavior" to="CharacterBody3D/MeshInstance3D/MeshInstance3D" method="set_target"]
 
 [editable path="AttackBehavior"]

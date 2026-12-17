@@ -3,6 +3,7 @@ class_name Damageable
 
 @export var HP : int = 100
 signal onHPChange(HP : int)
+signal onDamageableDeath(damageable : Damageable)
 signal onDeath()
 
 func take_damage(damage : int) -> void:
@@ -11,6 +12,7 @@ func take_damage(damage : int) -> void:
 	print(HP)
 	if HP <= 0 : 
 		onDeath.emit()
+		onDamageableDeath.emit(self)
 		
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

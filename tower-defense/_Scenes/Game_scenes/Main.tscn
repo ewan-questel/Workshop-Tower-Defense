@@ -18,7 +18,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.900769, 0, -13.219652)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5395823, 0, -6.777731)
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=566476318]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25139904, 1.4307461, 5.118938)
+transform = Transform3D(1, 0, 0, 0, 0.5902396, 0.80722815, 0, -0.80722815, 0.5902396, 0.25139904, 15.20101, 5.118938)
 
 [editable path="Mitraillette"]
 [editable path="Mitraillette/AttackBehavior"]
