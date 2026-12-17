@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://clwixjoojd46q"]
+
+[ext_resource type="PackedScene" uid="uid://3ptjl75slgd2" path="res://3D_Assets/Base/base_rebuild.glb" id="1_qpb6b"]
+
+[node name="base_rebuild" unique_id=1640741949 instance=ExtResource("1_qpb6b")]

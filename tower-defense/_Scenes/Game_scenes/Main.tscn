@@ -9,16 +9,16 @@
 [node name="Base" parent="." unique_id=21224582 instance=ExtResource("1_pj7om")]
 
 [node name="Mecha2" parent="." unique_id=930717523 instance=ExtResource("2_ene1h")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.630841, 0, -19.432158)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.33444, 0, -19.432158)
 
 [node name="Mecha3" parent="." unique_id=1531349185 instance=ExtResource("2_ene1h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.900769, 0, -13.219652)
 
-[node name="Mitraillette" parent="." unique_id=1419036821 instance=ExtResource("3_y34cy")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5395823, 0, -6.777731)
-
 [node name="Camera3D" type="Camera3D" parent="." unique_id=566476318]
-transform = Transform3D(1, 0, 0, 0, 0.5902396, 0.80722815, 0, -0.80722815, 0.5902396, 0.25139904, 15.20101, 5.118938)
+transform = Transform3D(1, 0, 0, 0, 0.5902396, 0.80722815, 0, -0.80722815, 0.5902396, -4.740962, 15.20101, 8.376783)
 
-[editable path="Mitraillette"]
-[editable path="Mitraillette/AttackBehavior"]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1129281595]
+transform = Transform3D(1, 0, 0, 0, 0.17329025, 0.9848708, 0, -0.9848708, 0.17329025, -7.2788944, 23.73195, 0)
+
+[node name="Mitraillette" parent="." unique_id=1419036821 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.40588, 0, -5.1283197)
