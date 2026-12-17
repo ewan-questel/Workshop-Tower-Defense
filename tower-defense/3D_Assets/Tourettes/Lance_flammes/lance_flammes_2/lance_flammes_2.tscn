@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://hacqipgjj2a1"]
+
+[ext_resource type="PackedScene" uid="uid://co4x0dnh7r32o" path="res://3D_Assets/Tourettes/Lance_flammes/lance_flammes_2/lance_flammes_2.glb" id="1_e4j5o"]
+
+[node name="lance_flammes_2" unique_id=1421666424 instance=ExtResource("1_e4j5o")]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c8x62gmbkum7x"]
+
+[ext_resource type="PackedScene" uid="uid://b4geffxmxsuon" path="res://3D_Assets/Ennemis/Quadrupède/quadrupède.glb" id="1_r3a86"]
+
+[node name="quadrupède" unique_id=104674050 instance=ExtResource("1_r3a86")]
+
+[node name="Cube" parent="." index="0" unique_id=181297208]
+transform = Transform3D(-1.5298985e-08, 0, -0.34999982, 0, 0.34999985, 0, 0.35000002, 0, -1.529898e-08, 0, 1.3479885, 0)

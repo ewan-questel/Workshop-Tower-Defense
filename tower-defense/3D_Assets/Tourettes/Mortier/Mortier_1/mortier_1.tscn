@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://vjeewtdeks0q"]
+
+[ext_resource type="PackedScene" uid="uid://bl0e6vpfdlc1e" path="res://3D_Assets/Tourettes/Mortier/Mortier_1/Mortier 1.glb" id="1_y73em"]
+
+[node name="Mortier 1" unique_id=2039467114 instance=ExtResource("1_y73em")]

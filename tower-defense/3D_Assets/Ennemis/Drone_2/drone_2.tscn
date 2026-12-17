@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ivbsu2ew1dac"]
+
+[ext_resource type="PackedScene" uid="uid://dtipberieg74m" path="res://3D_Assets/Ennemis/Drone_2/Drone_2.glb" id="1_s0q45"]
+
+[node name="Drone_2" unique_id=908841842 instance=ExtResource("1_s0q45")]
+
+[node name="MOB_air" parent="." index="0" unique_id=825627786]
+transform = Transform3D(-4.186822e-08, 9.279396e-09, 0.55456126, 0.55456126, 1.663974e-15, 4.186822e-08, -1.830118e-15, 0.29192856, -1.7627576e-08, -0.015767336, 1.2353221, 0.016873002)

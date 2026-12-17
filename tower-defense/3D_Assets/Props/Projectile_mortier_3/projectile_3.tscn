@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cx3k4ibbwwf4w"]
+
+[ext_resource type="PackedScene" uid="uid://dqijsitnsuwak" path="res://3D_Assets/Props/Projectile_mortier_3/projectile_3.glb" id="1_mr1n6"]
+
+[node name="projectile_3" unique_id=1683866889 instance=ExtResource("1_mr1n6")]

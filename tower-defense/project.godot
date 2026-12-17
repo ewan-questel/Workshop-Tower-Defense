@@ -32,6 +32,7 @@ enabled=PackedStringArray("res://addons/phantom_camera/plugin.cfg")
 [file_customization]
 
 folder_colors={
+"res://3D_Assets/": "orange",
 "res://Ressources/": "pink",
 "res://_Assets/": "red",
 "res://_Scenes/": "green",

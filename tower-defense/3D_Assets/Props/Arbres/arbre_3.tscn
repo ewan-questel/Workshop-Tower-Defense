@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://qt5dn18busrs"]
+
+[ext_resource type="PackedScene" uid="uid://clpj5cm7ynngu" path="res://3D_Assets/Props/Arbres/arbre3.glb" id="1_etsuk"]
+
+[node name="arbre3" unique_id=826691317 instance=ExtResource("1_etsuk")]
+
+[node name="ARBREVARIANTE3" parent="." index="0" unique_id=1370680068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.001283288, 0, 0)

@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://de4io82c0bbxo"]
+
+[ext_resource type="PackedScene" uid="uid://c4ikbs23u5nq7" path="res://3D_Assets/Ennemis/Gros_robot/gros_robot.glb" id="1_4vjld"]
+
+[node name="gros_robot" unique_id=1124919700 instance=ExtResource("1_4vjld")]
