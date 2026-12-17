@@ -6,8 +6,6 @@ extends CharacterBody3D
 @onready var Base = get_parent().get_parent().get_node("Base")
 
 func _ready() -> void:
-
-	print(Base)
 	pass
 
 func _physics_process(delta: float) -> void:
@@ -16,8 +14,7 @@ func _physics_process(delta: float) -> void:
 	velocity = direction
 	move_and_slide()
 
-
-
 func _on_damageable_on_death() -> void:
 	queue_free()
+	process_mode = Node.PROCESS_MODE_DISABLED
 	pass # Replace with function body.
