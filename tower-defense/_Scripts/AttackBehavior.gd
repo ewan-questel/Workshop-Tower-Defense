@@ -21,7 +21,7 @@ func attack(target : Damageable):
 func try_cast_attack():
 	if current_target :
 		current_target.take_damage(damage)
-	select_new_target()		
+	select_new_target()
 	
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

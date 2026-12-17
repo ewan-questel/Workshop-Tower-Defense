@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Tower Defense"
-run/main_scene="uid://cbo0lp3ou2o8h"
+run/main_scene="uid://buk4pb1a7h1hb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://_Assets/icon.svg"
 

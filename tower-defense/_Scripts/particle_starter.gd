@@ -1,16 +1,23 @@
 extends Node3D
 
-var target : Node3D
+var towers_target : Node3D
 var progress : float
 @export var particle : GPUParticles3D
 
 func set_target(_target : Node3D) -> void:
-	target = _target
+	towers_target = _target
 	pass
 
-func start_particle() -> void : 
+func start_particle() -> void :
 	particle.restart()
 	
 func _process(delta: float) -> void:
-	if target: 
-		look_at(target.global_position, Vector3.UP, true)
+	if towers_target: 
+		look_at(towers_target.global_position, Vector3.UP, false)
+		
+func _ready() -> void:
+	$"../../../AttackBehavior".on_attack_started.connect(start_particle)
+
+
+func _on_attack_behavior_on_target_selected(target: Node3D) -> void:
+	pass # Replace with function body.
