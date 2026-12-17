@@ -17,6 +17,7 @@ config/icon="res://_Assets/icon.svg"
 
 [autoload]
 
+PhantomCameraManager="*uid://duq6jhf6unyis"
 Base="*uid://bwwmdm4o22707"
 
 [display]
@@ -24,9 +25,14 @@ Base="*uid://bwwmdm4o22707"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/phantom_camera/plugin.cfg")
+
 [file_customization]
 
 folder_colors={
+"res://Ressources/": "pink",
 "res://_Assets/": "red",
 "res://_Scenes/": "green",
 "res://_Scripts/": "purple"
