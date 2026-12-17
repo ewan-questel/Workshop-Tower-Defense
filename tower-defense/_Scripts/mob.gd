@@ -1,7 +1,9 @@
 extends CharacterBody3D
+class_name Mobs
 
 @export var points : int = 100
-@export var moveSpeed : int = 5
+@export var moveSpeed = 1
+var targetClasses : Array = [Base, Tourelle]
 @onready var BasePosition =$"../Base"
 @onready var Base = get_parent().get_parent().get_node("Base")
 

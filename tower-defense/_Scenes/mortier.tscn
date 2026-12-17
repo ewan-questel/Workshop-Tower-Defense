@@ -27,8 +27,8 @@ shape = SubResource("BoxShape3D_kvad8")
 HP = 0
 
 [node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("3_nnhky")]
-damage = 20
-attack_speed = 3
+damage = 5
+attack_speed = 5
 
 [node name="Area3D" parent="AttackBehavior" index="0" unique_id=300022010]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15354729, 0, 0)
