@@ -16,6 +16,8 @@ config/icon="res://_Assets/icon.svg"
 
 [display]
 
+window/size/viewport_width=1920
+window/size/viewport_height=1080
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
@@ -24,7 +26,8 @@ window/stretch/aspect="expand"
 folder_colors={
 "res://_Assets/": "red",
 "res://_Scenes/": "green",
-"res://_Scripts/": "purple"
+"res://_Scripts/": "purple",
+"res://_UI/": "orange"
 }
 
 [layer_names]

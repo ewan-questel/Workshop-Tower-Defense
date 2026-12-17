@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1082.69 345.7">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Dégradé_sans_nom_39);
+      }
+
+      .cls-2 {
+        fill: #dadce0;
+      }
+
+      .cls-3 {
+        fill: url(#Blanc_Noir-8);
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15 {
+        mix-blend-mode: color-dodge;
+      }
+
+      .cls-3, .cls-5, .cls-9, .cls-11, .cls-12, .cls-14 {
+        opacity: .15;
+      }
+
+      .cls-16 {
+        mask: url(#mask-1);
+      }
+
+      .cls-17 {
+        fill: #1f487e;
+      }
+
+      .cls-18 {
+        mask: url(#mask);
+      }
+
+      .cls-4 {
+        fill: url(#Blanc_Noir-10);
+      }
+
+      .cls-4, .cls-6, .cls-7, .cls-8, .cls-10, .cls-13 {
+        opacity: .1;
+      }
+
+      .cls-5 {
+        fill: url(#Blanc_Noir);
+      }
+
+      .cls-6 {
+        fill: url(#Blanc_Noir-11);
+      }
+
+      .cls-19 {
+        opacity: .4;
+      }
+
+      .cls-20 {
+        filter: url(#luminosity-noclip-2);
+      }
+
+      .cls-21 {
+        fill: none;
+      }
+
+      .cls-7 {
+        fill: url(#Blanc_Noir-6);
+      }
+
+      .cls-8 {
+        fill: url(#Blanc_Noir-4);
+      }
+
+      .cls-9 {
+        fill: url(#Blanc_Noir-9);
+      }
+
+      .cls-22 {
+        isolation: isolate;
+      }
+
+      .cls-23 {
+        fill: url(#Dégradé_sans_nom_216);
+      }
+
+      .cls-24 {
+        fill: url(#Dégradé_sans_nom_11);
+      }
+
+      .cls-24, .cls-25 {
+        fill-opacity: .3;
+      }
+
+      .cls-25 {
+        fill: url(#Dégradé_sans_nom_228);
+      }
+
+      .cls-10 {
+        fill: url(#Blanc_Noir-5);
+      }
+
+      .cls-26 {
+        fill: #68a2e0;
+      }
+
+      .cls-27 {
+        fill: url(#Dégradé_sans_nom_228-2);
+      }
+
+      .cls-11 {
+        fill: url(#Blanc_Noir-2);
+      }
+
+      .cls-28 {
+        fill: #e1e2e5;
+      }
+
+      .cls-12 {
+        fill: url(#Blanc_Noir-7);
+      }
+
+      .cls-13 {
+        fill: url(#Blanc_Noir-12);
+      }
+
+      .cls-14 {
+        fill: url(#Blanc_Noir-3);
+      }
+
+      .cls-15 {
+        fill: #c1272d;
+      }
+
+      .cls-29 {
+        filter: url(#luminosity-noclip);
+      }
+    </style>
+    <filter id="luminosity-noclip" x="-113.15" y="16.24" width="1242.95" height="112.94" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="Dégradé_sans_nom_216" data-name="Dégradé sans nom 216" x1="417.48" y1="-176.89" x2="599.17" y2="322.31" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".5" stop-color="#181818"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mask" x="-113.15" y="16.24" width="1242.95" height="112.94" maskUnits="userSpaceOnUse">
+      <g class="cls-29">
+        <rect class="cls-23" x="-113.15" y="16.24" width="1242.95" height="112.94"/>
+      </g>
+    </mask>
+    <filter id="luminosity-noclip-2" x="-113.15" y="16.24" width="1242.95" height="112.94" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="Dégradé_sans_nom_39" data-name="Dégradé sans nom 39" x1="115.83" y1="-256.64" x2="900.83" y2="402.06" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".05" stop-color="#ddd"/>
+      <stop offset=".18" stop-color="#989898"/>
+      <stop offset=".29" stop-color="#616161"/>
+      <stop offset=".38" stop-color="#393939"/>
+      <stop offset=".45" stop-color="#202020"/>
+      <stop offset=".5" stop-color="#181818"/>
+      <stop offset=".55" stop-color="#202020"/>
+      <stop offset=".62" stop-color="#393939"/>
+      <stop offset=".71" stop-color="#616161"/>
+      <stop offset=".82" stop-color="#989898"/>
+      <stop offset=".95" stop-color="#ddd"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mask-1" x="-113.15" y="16.24" width="1242.95" height="112.94" maskUnits="userSpaceOnUse">
+      <g class="cls-20">
+        <rect class="cls-1" x="-113.15" y="16.24" width="1242.95" height="112.94"/>
+      </g>
+    </mask>
+    <linearGradient id="Blanc_Noir" data-name="Blanc, Noir" x1="972.03" y1="31.14" x2="1014.46" y2="104.65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="Blanc_Noir-2" data-name="Blanc, Noir" x1="991.22" y1="43.63" x2="1029.18" y2="109.37" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-3" data-name="Blanc, Noir" x1="1002.37" y1="46.79" x2="1042.24" y2="115.85" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-4" data-name="Blanc, Noir" x1="980.84" y1="60.73" x2="1005.65" y2="75.06" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-5" data-name="Blanc, Noir" x1="1002.41" y1="72.01" x2="1017.98" y2="80.99" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-6" data-name="Blanc, Noir" x1="1012.54" y1="75.68" x2="1032.06" y2="86.95" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-7" data-name="Blanc, Noir" x1="183.27" y1="31.14" x2="225.71" y2="104.65" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-8" data-name="Blanc, Noir" x1="202.46" y1="43.63" x2="240.42" y2="109.37" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-9" data-name="Blanc, Noir" x1="213.61" y1="46.79" x2="253.48" y2="115.85" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-10" data-name="Blanc, Noir" x1="307.59" y1="258.6" x2="332.41" y2="272.93" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-11" data-name="Blanc, Noir" x1="329.17" y1="269.88" x2="344.74" y2="278.86" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-12" data-name="Blanc, Noir" x1="339.3" y1="273.55" x2="358.82" y2="284.82" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Dégradé_sans_nom_228" data-name="Dégradé sans nom 228" x1="541.35" y1="52.13" x2="541.35" y2="110.01" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadce0"/>
+      <stop offset="1" stop-color="#00000c"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_11" data-name="Dégradé sans nom 11" x1="1068.42" y1="81.07" x2="14.27" y2="81.07" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadce0"/>
+      <stop offset=".14" stop-color="#d6d8dc"/>
+      <stop offset=".27" stop-color="#caccd0"/>
+      <stop offset=".41" stop-color="#b6b8bd"/>
+      <stop offset=".54" stop-color="#9a9ca2"/>
+      <stop offset=".68" stop-color="#77787f"/>
+      <stop offset=".81" stop-color="#4b4b55"/>
+      <stop offset=".94" stop-color="#181823"/>
+      <stop offset="1" stop-color="#00000c"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_228-2" data-name="Dégradé sans nom 228" x1="541.35" y1="110.01" x2="541.35" y2="52.13" xlink:href="#Dégradé_sans_nom_228"/>
+  </defs>
+  <g class="cls-22">
+    <g id="Calque_2" data-name="Calque 2">
+      <g id="Calque_4" data-name="Calque 4">
+        <g>
+          <g>
+            <path class="cls-26" d="M1082.69,23.57H0v76.97c8.14,8.14,12.7,12.7,20.84,20.84h1041.02c8.13-8.14,12.7-12.7,20.83-20.84V23.57Z"/>
+            <g class="cls-18">
+              <path class="cls-17" d="M1082.69,23.57H0v76.97c8.14,8.14,12.7,12.7,20.84,20.84h1041.02c8.13-8.14,12.7-12.7,20.83-20.84V23.57Z"/>
+            </g>
+            <g class="cls-16">
+              <path class="cls-15" d="M1082.69,23.57H0v76.97c8.14,8.14,12.7,12.7,20.84,20.84h1041.02c8.13-8.14,12.7-12.7,20.83-20.84V23.57Z"/>
+            </g>
+            <g>
+              <g>
+                <polygon class="cls-5" points="960.52 135.79 942.72 126.76 1025.97 0 1043.77 9.03 960.52 135.79"/>
+                <polygon class="cls-11" points="972.71 141.98 964.44 137.78 1047.69 11.02 1055.96 15.22 972.71 141.98"/>
+                <polygon class="cls-14" points="986.85 147.83 974.51 141.56 1057.75 14.81 1070.1 21.07 986.85 147.83"/>
+              </g>
+              <g>
+                <polygon class="cls-8" points="960.52 135.79 942.72 126.76 1025.97 0 1043.77 9.03 960.52 135.79"/>
+                <polygon class="cls-10" points="972.71 141.98 964.44 137.78 1047.69 11.02 1055.96 15.22 972.71 141.98"/>
+                <polygon class="cls-7" points="986.85 147.83 974.51 141.56 1057.75 14.81 1070.1 21.07 986.85 147.83"/>
+              </g>
+              <rect class="cls-21" x="788.76" y="23.57" width="293.94" height="97.81"/>
+            </g>
+            <g>
+              <g>
+                <polygon class="cls-12" points="171.77 135.79 153.96 126.76 237.21 0 255.01 9.03 171.77 135.79"/>
+                <polygon class="cls-3" points="183.95 141.98 175.68 137.78 258.93 11.02 267.2 15.22 183.95 141.98"/>
+                <polygon class="cls-9" points="198.1 147.83 185.75 141.56 269 14.81 281.34 21.07 198.1 147.83"/>
+              </g>
+              <g>
+                <polygon class="cls-4" points="287.28 333.66 269.48 324.63 352.72 197.87 370.52 206.91 287.28 333.66"/>
+                <polygon class="cls-6" points="299.46 339.85 291.19 335.65 374.44 208.89 382.71 213.09 299.46 339.85"/>
+                <polygon class="cls-13" points="313.61 345.7 301.26 339.43 384.51 212.68 396.85 218.94 313.61 345.7"/>
+              </g>
+              <rect class="cls-21" y="23.57" width="293.94" height="97.81"/>
+            </g>
+          </g>
+          <g>
+            <path class="cls-2" d="M1051.07,52.13H31.62l-17.35,17.35v23.18l17.35,17.35h1019.45c6.78-6.78,10.58-10.58,17.35-17.35v-23.18C1061.65,62.7,1057.85,58.9,1051.07,52.13Z"/>
+            <path class="cls-25" d="M1051.07,52.13H31.62l-17.35,17.35v23.18l17.35,17.35h1019.45c6.78-6.78,10.58-10.58,17.35-17.35v-23.18C1061.65,62.7,1057.85,58.9,1051.07,52.13Z"/>
+            <path class="cls-24" d="M1051.07,52.13H31.62l-17.35,17.35v23.18l17.35,17.35h1019.45c6.78-6.78,10.58-10.58,17.35-17.35v-23.18C1061.65,62.7,1057.85,58.9,1051.07,52.13Z"/>
+            <path class="cls-28" d="M1049.84,55.09l15.62,15.62v20.72l-15.62,15.62H32.85l-10.19-10.19-5.43-5.43v-20.72l5.43-5.44,10.19-10.18H1049.84ZM1051.07,52.13H31.62c-6.78,6.77-10.57,10.57-17.35,17.35v23.18c6.78,6.77,10.57,10.57,17.35,17.35h1019.45c6.78-6.78,10.58-10.58,17.35-17.35v-23.18C1061.65,62.7,1057.85,58.9,1051.07,52.13H1051.07Z"/>
+            <g class="cls-19">
+              <path class="cls-27" d="M1049.84,55.09l15.62,15.62v20.72l-15.62,15.62H32.85l-10.19-10.19-5.43-5.43v-20.72l5.43-5.44,10.19-10.18H1049.84ZM1051.07,52.13H31.62c-6.78,6.77-10.57,10.57-17.35,17.35v23.18c6.78,6.77,10.57,10.57,17.35,17.35h1019.45c6.78-6.78,10.58-10.58,17.35-17.35v-23.18C1061.65,62.7,1057.85,58.9,1051.07,52.13H1051.07Z"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
