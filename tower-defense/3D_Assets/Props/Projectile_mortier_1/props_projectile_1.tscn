@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bojku732jo5yd"]
+
+[ext_resource type="PackedScene" uid="uid://cct24gunlvq5i" path="res://3D_Assets/Props/Projectile_mortier_1/PROPS_projectile_1.glb" id="1_pjxvr"]
+
+[node name="PROPS_projectile_1" unique_id=1958613262 instance=ExtResource("1_pjxvr")]
+
+[node name="PROPS_projectile_mortier_1" parent="." index="0" unique_id=1582520355]
+transform = Transform3D(0, 1.6912436e-08, -0.38691142, 0.06371375, 0, 0, 0, -0.38691142, -1.6912436e-08, 0, 0.18228687, 0)

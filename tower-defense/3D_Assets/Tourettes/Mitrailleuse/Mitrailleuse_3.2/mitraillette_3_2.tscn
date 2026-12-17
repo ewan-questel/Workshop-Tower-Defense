@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://wctewvesnyco"]
+
+[ext_resource type="PackedScene" uid="uid://urjr0xoxg4ch" path="res://3D_Assets/Tourettes/Mitrailleuse/Mitrailleuse_3.2/Mitraillette_3.2.glb" id="1_2qfdj"]
+
+[node name="Mitraillette_3_2" unique_id=498608059 instance=ExtResource("1_2qfdj")]
+
+[node name="Canon_001" parent="." index="0" unique_id=146577577]
+transform = Transform3D(-0.56379133, 0, -6.681712e-08, 0, 0.1446894, 0, 4.92882e-08, 0, -0.76429874, 0.00041747093, 0.31053185, -0.012149282)

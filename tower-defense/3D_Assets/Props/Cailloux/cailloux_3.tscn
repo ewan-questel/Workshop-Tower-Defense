@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bva7mruwd7fr2"]
+
+[ext_resource type="PackedScene" uid="uid://daidfk2cnx8eu" path="res://3D_Assets/Props/Cailloux/CAILLOUX.glb" id="1_lfgwc"]
+
+[node name="CAILLOUX3" unique_id=1394985337 instance=ExtResource("1_lfgwc")]
+
+[node name="CAILLOUX" parent="." index="0" unique_id=2126176714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8172796, -0.042991135, 0.01102674)
+
+[node name="CAILLOUX2" parent="." index="1" unique_id=1957727788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6732098, -0.042991135, 0.01102674)
+
+[node name="PETIT CAILLOUX" parent="." index="2" unique_id=1602589598]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15428603, 0, -0.10074133)

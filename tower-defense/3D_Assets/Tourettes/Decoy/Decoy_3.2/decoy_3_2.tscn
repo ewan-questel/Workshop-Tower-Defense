@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cc2qx2nebkefu"]
+
+[ext_resource type="PackedScene" uid="uid://dcixoe87ieku1" path="res://3D_Assets/Tourettes/Decoy/Decoy_3.2/Decoy_3.2.glb" id="1_s1l7a"]
+
+[node name="Decoy_3_2" unique_id=541446083 instance=ExtResource("1_s1l7a")]
