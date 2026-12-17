@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://cgd8v52c4aer5"]
+
+[ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="1_jo237"]
+[ext_resource type="Script" uid="uid://drmft81bxeewm" path="res://_Scripts/AttackBehavior.gd" id="2_2ytp7"]
+[ext_resource type="PackedScene" uid="uid://cd8f3n3iwxvj6" path="res://_Scenes/Damageable.tscn" id="3_2ytp7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_7oqxs"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rwbl6"]
+radius = 10.0
+
+[sub_resource type="Curve" id="Curve_2ytp7"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -3.5816782, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_co7r7"]
+curve = SubResource("Curve_2ytp7")
+
+[sub_resource type="Curve" id="Curve_1hybj"]
+_limits = [0.0, 3.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 3), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_rwbl6"]
+curve = SubResource("Curve_1hybj")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_hegmp"]
+spread = 0.0
+initial_velocity_min = 50.0
+initial_velocity_max = 50.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = 0.99999774
+linear_accel_max = 0.99999774
+scale_over_velocity_curve = SubResource("CurveTexture_rwbl6")
+color = Color(0, 1, 1, 1)
+alpha_curve = SubResource("CurveTexture_co7r7")
+collision_mode = 2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1p7un"]
+transparency = 1
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_m6ymt"]
+material = SubResource("StandardMaterial3D_1p7un")
+
+[node name="Tourelles" type="Node3D" unique_id=1419036821]
+script = ExtResource("1_jo237")
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=923854595]
+script = ExtResource("1_jo237")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=195967619]
+shape = SubResource("BoxShape3D_kvad8")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D/CollisionShape3D" unique_id=732588518]
+mesh = SubResource("CylinderMesh_7oqxs")
+
+[node name="AttackBehavior" type="Node3D" parent="." unique_id=1803615014]
+transform = Transform3D(0.99999875, -0.0013394242, 0.00083447277, 0.0013400253, 0.99999887, -0.0007313448, -0.0008335071, 0.00073244516, 0.9999994, 0, 0.7096852, 0)
+script = ExtResource("2_2ytp7")
+damage = 10
+
+[node name="Area3D" type="Area3D" parent="AttackBehavior" unique_id=300022010]
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AttackBehavior/Area3D" unique_id=1552289051]
+transform = Transform3D(1, -9.382006e-10, 0, -2.5011104e-11, 1.0000024, -7.450581e-09, 7.450581e-09, 0, 1, 0, 0, 0)
+shape = SubResource("CylinderShape3D_rwbl6")
+
+[node name="Timer" type="Timer" parent="AttackBehavior" unique_id=1208181495]
+wait_time = 1.5
+one_shot = true
+
+[node name="Damageable" parent="." unique_id=310221835 instance=ExtResource("3_2ytp7")]
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=485084441]
+emitting = false
+amount = 10
+lifetime = 10.0
+one_shot = true
+process_material = SubResource("ParticleProcessMaterial_hegmp")
+draw_pass_1 = SubResource("SphereMesh_m6ymt")
+
+[connection signal="Destroyed" from="CharacterBody3D" to="CharacterBody3D" method="_on_destroyed"]
+[connection signal="body_entered" from="AttackBehavior/Area3D" to="AttackBehavior" method="_on_3d_body_detected"]
+[connection signal="body_exited" from="AttackBehavior/Area3D" to="AttackBehavior" method="_on_area_3d_body_exited"]

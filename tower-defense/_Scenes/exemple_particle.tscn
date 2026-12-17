@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://kp0uf1wxfk73"]
+
+[sub_resource type="Curve" id="Curve_bs17k"]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0), -3.5816782, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_oouyy"]
+curve = SubResource("Curve_bs17k")
+
+[sub_resource type="Curve" id="Curve_d3sx4"]
+_limits = [0.0, 3.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 3), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="CurveTexture" id="CurveTexture_h8gov"]
+curve = SubResource("Curve_d3sx4")
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_7oqxs"]
+spread = 0.0
+initial_velocity_min = 500.0
+initial_velocity_max = 500.0
+gravity = Vector3(0, 0, 0)
+linear_accel_min = 0.99999774
+linear_accel_max = 0.99999774
+scale_over_velocity_curve = SubResource("CurveTexture_h8gov")
+color = Color(0, 1, 1, 1)
+alpha_curve = SubResource("CurveTexture_oouyy")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ary2h"]
+transparency = 1
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_ous7h"]
+material = SubResource("StandardMaterial3D_ary2h")
+
+[node name="GPUParticles3D" type="GPUParticles3D" unique_id=753606957]
+amount = 10
+lifetime = 10.0
+process_material = SubResource("ParticleProcessMaterial_7oqxs")
+draw_pass_1 = SubResource("SphereMesh_ous7h")

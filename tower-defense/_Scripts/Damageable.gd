@@ -1,0 +1,22 @@
+extends Node3D
+class_name Damageable
+
+@export var HP : int = 100
+signal onHPChange(HP : int)
+signal onDeath()
+
+func take_damage(damage : int) -> void:
+	HP -= damage
+	onHPChange.emit(HP, 100)
+	print(HP)
+	if HP <= 0 : 
+		onDeath.emit()
+		
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass # Replace with function body.
+
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass

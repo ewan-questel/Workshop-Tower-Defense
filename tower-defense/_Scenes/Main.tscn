@@ -1,3 +1,23 @@
-[gd_scene format=3 uid="uid://cbo0lp3ou2o8h"]
+[gd_scene format=3 uid="uid://buk4pb1a7h1hb"]
 
-[node name="Node3D" type="Node3D" unique_id=345716235]
+[ext_resource type="PackedScene" uid="uid://bwwmdm4o22707" path="res://_Scenes/Base.tscn" id="1_asnbu"]
+[ext_resource type="Script" uid="uid://d1k7ulfuhbm4c" path="res://_Scripts/main.gd" id="1_sujml"]
+[ext_resource type="PackedScene" uid="uid://cgd8v52c4aer5" path="res://_Scenes/tourelles.tscn" id="2_7k0l4"]
+[ext_resource type="PackedScene" uid="uid://b3p30nikrm20e" path="res://_Scenes/mobs.tscn" id="3_7k0l4"]
+
+[node name="Main" type="Node3D" unique_id=345716235]
+script = ExtResource("1_sujml")
+
+[node name="Base" parent="." unique_id=1824806014 instance=ExtResource("1_asnbu")]
+
+[node name="Tourelles" parent="." unique_id=1419036821 instance=ExtResource("2_7k0l4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.27, 0, -4.286)
+
+[node name="Tourelles2" parent="." unique_id=1300813124 instance=ExtResource("2_7k0l4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.862, 0, -1.473)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1195242110]
+transform = Transform3D(0.99845386, 0, 0.055587053, 0, 1, 0, -0.055587053, 0, 0.99845386, 1.3575411, 1.0124946, 4.601715)
+
+[node name="Mobs" parent="." unique_id=1041106381 instance=ExtResource("3_7k0l4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1135223, -4.7683716e-07, -23.983948)

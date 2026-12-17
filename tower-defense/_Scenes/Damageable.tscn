@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cd8f3n3iwxvj6"]
+
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="1_3ddqn"]
+
+[node name="Damageable" type="Node3D" unique_id=155349158]
+script = ExtResource("1_3ddqn")
+metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
