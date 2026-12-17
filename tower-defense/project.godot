@@ -11,22 +11,28 @@ config_version=5
 [application]
 
 config/name="Tower Defense"
-run/main_scene="uid://buk4pb1a7h1hb"
+run/main_scene="uid://cbo0lp3ou2o8h"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://_Assets/icon.svg"
 
 [autoload]
 
 Base="*uid://bwwmdm4o22707"
+PhantomCameraManager="*uid://duq6jhf6unyis"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/phantom_camera/plugin.cfg")
+
 [file_customization]
 
 folder_colors={
+"res://Ressources/": "pink",
 "res://_Assets/": "red",
 "res://_Scenes/": "green",
 "res://_Scripts/": "purple"
