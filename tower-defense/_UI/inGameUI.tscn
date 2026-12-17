@@ -22,3 +22,8 @@ layout_mode = 2
 
 [node name="Button4" parent="VBoxContainer" unique_id=1754911301 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+
+[editable path="VBoxContainer/Button"]
+[editable path="VBoxContainer/Button2"]
+[editable path="VBoxContainer/Button3"]
+[editable path="VBoxContainer/Button4"]
