@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://0cwlgdasf730"]
+
+[ext_resource type="Script" uid="uid://dmmyidrdgmrs5" path="res://_Scripts/WaveScripts/spawner.gd" id="1_acc0h"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_apyla"]
+
+[node name="Spawner" type="Node3D" unique_id=107779398]
+script = ExtResource("1_acc0h")
+
+[node name="Timer" type="Timer" parent="." unique_id=1053112741]
+wait_time = 0.05
+autostart = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1021838720]
+mesh = SubResource("TorusMesh_apyla")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

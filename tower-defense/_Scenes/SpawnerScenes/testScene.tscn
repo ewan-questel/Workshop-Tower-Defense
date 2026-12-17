@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://11rbol17cmob"]
+
+[ext_resource type="PackedScene" uid="uid://br3vbe045woir" path="res://_Scenes/camera/main_camera.tscn" id="2_tswa3"]
+[ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="3_3fcnp"]
+[ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="4_v3xc8"]
+[ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="5_2jggm"]
+[ext_resource type="PackedScene" uid="uid://2i8vflrp8u5" path="res://_Scenes/SpawnerScenes/WaveManager.tscn" id="6_3fcnp"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_27e6p"]
+
+[sub_resource type="Resource" id="Resource_nol2u"]
+script = ExtResource("4_v3xc8")
+
+[sub_resource type="Resource" id="Resource_dn3ig"]
+script = ExtResource("5_2jggm")
+
+[node name="TestScene" type="Node3D" unique_id=1537473454]
+
+[node name="Camera3D" parent="." unique_id=1334888545 instance=ExtResource("2_tswa3")]
+transform = Transform3D(1, 0, 0, 0, 0.50982964, 0.8602754, 0, -0.8602754, 0.50982964, 0, 28.766201, 12.994284)
+top_level = true
+
+[node name="Marker3D" type="Marker3D" parent="." unique_id=1599776580]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 0.3, 0, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Marker3D" unique_id=77749982]
+mesh = SubResource("SphereMesh_27e6p")
+
+[node name="PhantomCamera3D" type="Node3D" parent="." unique_id=237726701 node_paths=PackedStringArray("look_at_target")]
+transform = Transform3D(1, 0, 0, 0, 0.50982964, 0.8602754, 0, -0.8602754, 0.50982964, 0, 28.766201, 12.994284)
+script = ExtResource("3_3fcnp")
+look_at_mode = 3
+look_at_target = NodePath("../Marker3D")
+tween_resource = SubResource("Resource_nol2u")
+camera_3d_resource = SubResource("Resource_dn3ig")
+metadata/_custom_type_script = "uid://csjccrhj5wnx7"
+
+[node name="WaveManager" parent="." unique_id=514347080 instance=ExtResource("6_3fcnp")]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2019029453]
+transform = Transform3D(1, 0, 0, 0, 0.04464163, 0.99900305, 0, -0.99900305, 0.04464163, 0, 4.952462, 0)

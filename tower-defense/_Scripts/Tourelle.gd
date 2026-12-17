@@ -1,4 +1,4 @@
-extends CharacterBody3D
+extends Node3D
 class_name tourelle
 
 var towerLevel : int = 200

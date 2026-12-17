@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bbxtjjhtmwl3w"]
+
+[ext_resource type="Script" uid="uid://drmft81bxeewm" path="res://_Scripts/AttackBehavior.gd" id="1_8s0ta"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rwbl6"]
+height = 0.25
+radius = 3.0
+
+[node name="AttackBehavior" type="Node3D" unique_id=1803615014]
+script = ExtResource("1_8s0ta")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=300022010]
+collision_mask = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1552289051]
+shape = SubResource("CylinderShape3D_rwbl6")
+
+[node name="Timer" type="Timer" parent="." unique_id=1208181495]
+wait_time = 1.5
+one_shot = true
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_3d_body_detected"]
+[connection signal="body_exited" from="Area3D" to="." method="_on_area_3d_body_exited"]

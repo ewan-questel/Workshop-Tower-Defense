@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://2i8vflrp8u5"]
+
+[ext_resource type="Script" uid="uid://buq2cccs268b3" path="res://_Scripts/WaveScripts/wave_manager.gd" id="1_o54xn"]
+[ext_resource type="Script" uid="uid://ehgglhqb3qg2" path="res://_Scripts/WaveScripts/WaveRessource.gd" id="2_1sebg"]
+[ext_resource type="Resource" uid="uid://b3fmbdnp8mfyj" path="res://Ressources/wave0.tres" id="3_vybmh"]
+[ext_resource type="Resource" uid="uid://uqyrpwn6sp7t" path="res://Ressources/wave1.tres" id="4_aiqvw"]
+
+[node name="WaveManager" type="Node3D" unique_id=514347080]
+script = ExtResource("1_o54xn")
+waveArray = Array[ExtResource("2_1sebg")]([ExtResource("3_vybmh"), ExtResource("4_aiqvw")])
+
+[node name="Timer" type="Timer" parent="." unique_id=1346533022]
