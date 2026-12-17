@@ -9,6 +9,7 @@ signal onDeath()
 func take_damage(damage : int) -> void:
 	HP = HP - damage
 	onHPChange.emit(HP, 100)
+	print(HP)
 	if HP <= 0 : 
 		onDeath.emit()
 		onDamageableDeath.emit(self)
