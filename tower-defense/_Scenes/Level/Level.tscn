@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://bruq568t7ic6e"]
 
-[ext_resource type="PackedScene" uid="uid://84vls44lxuax" path="res://_Scenes/BaseGPE.tscn" id="1_rh07n"]
 [ext_resource type="PackedScene" uid="uid://br3vbe045woir" path="res://_Scenes/camera/main_camera.tscn" id="2_ooxir"]
 [ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="3_47kh1"]
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="4_j44r1"]
@@ -17,8 +16,6 @@ script = ExtResource("4_j44r1")
 script = ExtResource("5_rloig")
 
 [node name="Level" type="Node3D" unique_id=1902139274]
-
-[node name="BaseGpe" parent="." unique_id=64279228 instance=ExtResource("1_rh07n")]
 
 [node name="Camera3D" parent="." unique_id=1334888545 instance=ExtResource("2_ooxir")]
 transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, 0, 5.348542, 3)

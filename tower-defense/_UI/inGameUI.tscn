@@ -3,6 +3,8 @@
 [ext_resource type="PackedScene" uid="uid://dsh72pormxgt4" path="res://_UI/turretButton.tscn" id="1_1gukj"]
 [ext_resource type="Script" uid="uid://csih2cvtb06rn" path="res://_Scripts/Shop_Manager.gd" id="2_abvhb"]
 [ext_resource type="PackedScene" uid="uid://cac6p04isak3j" path="res://_Scenes/mortier.tscn" id="2_tbmmf"]
+[ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="3_4j1xy"]
+[ext_resource type="PackedScene" uid="uid://0hpjs8220h0k" path="res://_Scenes/Tourelles/Decoy.tscn" id="4_jculm"]
 
 [node name="InGameUi" type="CanvasLayer" unique_id=673859734]
 
@@ -19,9 +21,11 @@ turret_to_build = ExtResource("2_tbmmf")
 
 [node name="Button2" parent="VBoxContainer" unique_id=1633375516 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+turret_to_build = ExtResource("3_4j1xy")
 
 [node name="Button3" parent="VBoxContainer" unique_id=637950821 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+turret_to_build = ExtResource("4_jculm")
 
 [node name="Button4" parent="VBoxContainer" unique_id=1754911301 instance=ExtResource("1_1gukj")]
 layout_mode = 2

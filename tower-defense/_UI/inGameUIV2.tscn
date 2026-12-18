@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dsa42eq5gkx5f"]
+
+[ext_resource type="PackedScene" uid="uid://bc6313x4ac77s" path="res://_UI/turretButtonV2.tscn" id="1_m45q2"]
+[ext_resource type="Script" uid="uid://csih2cvtb06rn" path="res://_Scripts/Shop_Manager.gd" id="5_idacu"]
+
+[node name="InGameUi" type="CanvasLayer" unique_id=673859734]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=239271461]
+offset_left = 5.0
+offset_top = 174.0
+offset_right = 305.0
+offset_bottom = 859.0
+alignment = 1
+
+[node name="Turret Button" parent="VBoxContainer" unique_id=1660000115 instance=ExtResource("1_m45q2")]
+layout_mode = 2
+
+[node name="Turret Button2" parent="VBoxContainer" unique_id=1318226715 instance=ExtResource("1_m45q2")]
+layout_mode = 2
+
+[node name="Turret Button3" parent="VBoxContainer" unique_id=351321899 instance=ExtResource("1_m45q2")]
+layout_mode = 2
+
+[node name="Turret Button4" parent="VBoxContainer" unique_id=1035803499 instance=ExtResource("1_m45q2")]
+layout_mode = 2
+
+[node name="ShopManager" type="Node" parent="." unique_id=1967838191]
+script = ExtResource("5_idacu")
