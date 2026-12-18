@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dxxhpn7n25nna"
-path="res://.godot/imported/Fichier_5ui_.svg-374024d0fa75231ba49bf4bdc9ae2811.ctex"
+uid="uid://y045tyawx0da"
+path="res://.godot/imported/LanceFlammes_1.png-44377a1c88a068245f322400c03318dd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_Assets/SVG_UI/Fichier_5ui_.svg"
-dest_files=["res://.godot/imported/Fichier_5ui_.svg-374024d0fa75231ba49bf4bdc9ae2811.ctex"]
+source_file="res://_Assets/SVG_UI/Icons/LanceFlammes_1.png"
+dest_files=["res://.godot/imported/LanceFlammes_1.png-44377a1c88a068245f322400c03318dd.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false
