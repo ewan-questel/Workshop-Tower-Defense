@@ -4,8 +4,12 @@
 [ext_resource type="Script" uid="uid://csih2cvtb06rn" path="res://_Scripts/Shop_Manager.gd" id="2_abvhb"]
 [ext_resource type="PackedScene" uid="uid://cac6p04isak3j" path="res://_Scenes/mortier.tscn" id="2_tbmmf"]
 [ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="3_4j1xy"]
-[ext_resource type="Texture2D" uid="uid://ddgg2v8ycwmi6" path="res://_Assets/SVG_UI/Button Main/button_main.svg" id="3_jculm"]
+[ext_resource type="Texture2D" uid="uid://b224ngiugd1x5" path="res://_Assets/SVG_UI/Icons/Mortier_1.png" id="3_gea3j"]
 [ext_resource type="PackedScene" uid="uid://0hpjs8220h0k" path="res://_Scenes/Tourelles/Decoy.tscn" id="4_jculm"]
+[ext_resource type="Texture2D" uid="uid://bvb7tef68dgxk" path="res://_Assets/SVG_UI/Icons/Mitraillette_2.png" id="5_g6ksx"]
+[ext_resource type="Texture2D" uid="uid://y045tyawx0da" path="res://_Assets/SVG_UI/Icons/LanceFlammes_1.png" id="7_kpsyn"]
+[ext_resource type="PackedScene" uid="uid://fymigwtcpj7j" path="res://_Scenes/Tourelles/Tesla.tscn" id="8_6m5ly"]
+[ext_resource type="Texture2D" uid="uid://dp4nm6epha31h" path="res://_Assets/SVG_UI/Icons/Tesla_2.png" id="9_5dlbw"]
 
 [node name="InGameUi" type="CanvasLayer" unique_id=673859734]
 
@@ -19,18 +23,22 @@ alignment = 1
 [node name="Button" parent="VBoxContainer" unique_id=78248291 instance=ExtResource("1_1gukj")]
 layout_mode = 2
 turret_to_build = ExtResource("2_tbmmf")
-turret_icon = ExtResource("3_jculm")
+turret_icon = ExtResource("3_gea3j")
 
 [node name="Button2" parent="VBoxContainer" unique_id=1633375516 instance=ExtResource("1_1gukj")]
 layout_mode = 2
 turret_to_build = ExtResource("3_4j1xy")
+turret_icon = ExtResource("5_g6ksx")
 
 [node name="Button3" parent="VBoxContainer" unique_id=637950821 instance=ExtResource("1_1gukj")]
 layout_mode = 2
 turret_to_build = ExtResource("4_jculm")
+turret_icon = ExtResource("7_kpsyn")
 
 [node name="Button4" parent="VBoxContainer" unique_id=1754911301 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+turret_to_build = ExtResource("8_6m5ly")
+turret_icon = ExtResource("9_5dlbw")
 
 [node name="ShopManager" type="Node" parent="." unique_id=1967838191]
 script = ExtResource("2_abvhb")
