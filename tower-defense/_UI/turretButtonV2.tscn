@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://bc6313x4ac77s"]
+
+[ext_resource type="Theme" uid="uid://bwptglhqqe784" path="res://_Assets/SVG_UI/Button Main/turret_button_theme.tres" id="1_h76m2"]
+[ext_resource type="Script" uid="uid://dqu2rlu0yg1b7" path="res://_Scripts/UI/turret_button.gd" id="2_ricxf"]
+[ext_resource type="Texture2D" uid="uid://p60xj8mo8k88" path="res://_Assets/icon.svg" id="3_oqte0"]
+
+[node name="Turret Button" type="PanelContainer" unique_id=1660000115]
+custom_minimum_size = Vector2(300, 0)
+custom_maximum_size = Vector2(300, -1)
+offset_right = 250.0
+offset_bottom = 90.0
+mouse_filter = 1
+theme = ExtResource("1_h76m2")
+script = ExtResource("2_ricxf")
+
+[node name="Button" type="Button" parent="." unique_id=78248291]
+custom_minimum_size = Vector2(120, 120)
+layout_mode = 2
+size_flags_horizontal = 0
+icon = ExtResource("3_oqte0")
+icon_alignment = 1
+expand_icon = true
+
+[connection signal="pressed" from="Button" to="." method="press_button"]

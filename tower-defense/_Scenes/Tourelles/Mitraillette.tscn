@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bbxtjjhtmwl3w" path="res://_Scenes/Game_scenes/AttackBehavior.tscn" id="2_ey3a7"]
 [ext_resource type="PackedScene" uid="uid://dl6vmwb11v1fw" path="res://3D_Assets/Tourettes/Mitrailleuse/Mitrailleuse_1/mitraillette_1.tscn" id="2_hvyoo"]
 [ext_resource type="Script" uid="uid://bde0x651vrvnb" path="res://_Scripts/particle_starter.gd" id="3_hvyoo"]
-[ext_resource type="ArrayMesh" uid="uid://q0tfleyvt7g4" path="res://3D_Assets/Props/Projectile_mortier_1/PROPS_projectile_1_Cube_025.res" id="4_hdfhu"]
+[ext_resource type="ArrayMesh" uid="uid://sp8jyq2kkvjd" path="res://3D_Assets/Props/Projectile_mortier_1/PROPS_projectile_1_Cube_025.res" id="4_hdfhu"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
 
@@ -103,13 +103,13 @@ script = ExtResource("1_p3kv1")
 script = ExtResource("1_p3kv1")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=195967619]
-transform = Transform3D(1, 0, 0, 0, 2.216021, 0, 0, 0, 1, 0, 0, 0)
 shape = SubResource("BoxShape3D_kvad8")
+debug_color = Color(0.8392157, 0, 0.9254902, 0.5803922)
 
 [node name="Mitraillette_1" parent="CharacterBody3D" unique_id=1056212508 instance=ExtResource("2_hvyoo")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Canon" parent="CharacterBody3D/Mitraillette_1" index="0" unique_id=1914136754 node_paths=PackedStringArray("particle")]
+[node name="Canon" parent="CharacterBody3D/Mitraillette_1" index="0" unique_id=431169289 node_paths=PackedStringArray("particle")]
 mesh = SubResource("ArrayMesh_hdfhu")
 script = ExtResource("3_hvyoo")
 particle = NodePath("GPUParticles3D")
@@ -127,6 +127,7 @@ draw_pass_1 = ExtResource("4_hdfhu")
 attack_speed = 0.6
 
 [connection signal="Destroyed" from="CharacterBody3D" to="CharacterBody3D" method="_on_destroyed"]
+[connection signal="input_event" from="CharacterBody3D" to="." method="on_turret_selected"]
 [connection signal="on_attack_started" from="AttackBehavior" to="CharacterBody3D/Mitraillette_1/Canon" method="start_particle"]
 [connection signal="on_target_selected" from="AttackBehavior" to="CharacterBody3D/Mitraillette_1/Canon" method="set_target"]
 
