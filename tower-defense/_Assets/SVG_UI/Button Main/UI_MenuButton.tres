@@ -1,0 +1,6 @@
+[gd_resource type="AtlasTexture" format=3 uid="uid://bix6s1w8m3soj"]
+
+[ext_resource type="Texture2D" uid="uid://cfa77v77n6reg" path="res://_Assets/SVG_UI/Button Main/MenuButton.png" id="1_q2edc"]
+
+[resource]
+atlas = ExtResource("1_q2edc")

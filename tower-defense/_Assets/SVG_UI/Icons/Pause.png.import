@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c31wkodr2nc1v"
-path="res://.godot/imported/Fichier_6ui_.svg-f2a35c4040f3c4a2839436322093d9de.ctex"
+uid="uid://uoshwo2157ph"
+path="res://.godot/imported/Pause.png-d4a518ede86fcc3c9d3fdaa95c1cd66e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_Assets/SVG_UI/Fichier_6ui_.svg"
-dest_files=["res://.godot/imported/Fichier_6ui_.svg-f2a35c4040f3c4a2839436322093d9de.ctex"]
+source_file="res://_Assets/SVG_UI/Icons/Pause.png"
+dest_files=["res://.godot/imported/Pause.png-d4a518ede86fcc3c9d3fdaa95c1cd66e.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false

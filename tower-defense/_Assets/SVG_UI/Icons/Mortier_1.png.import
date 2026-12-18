@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctmcyd3tnmh4f"
-path="res://.godot/imported/Fichier_2ui_.svg-3b7c89e90425db9afaee098a311c1968.ctex"
+uid="uid://b224ngiugd1x5"
+path="res://.godot/imported/Mortier_1.png-3bf9606f3b63d7ebb0d989d435cf308e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://_Assets/SVG_UI/Fichier_2ui_.svg"
-dest_files=["res://.godot/imported/Fichier_2ui_.svg-3b7c89e90425db9afaee098a311c1968.ctex"]
+source_file="res://_Assets/SVG_UI/Icons/Mortier_1.png"
+dest_files=["res://.godot/imported/Mortier_1.png-3bf9606f3b63d7ebb0d989d435cf308e.ctex"]
 
 [params]
 
@@ -38,6 +38,3 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
-svg/scale=1.0
-editor/scale_with_editor_scale=false
-editor/convert_colors_with_editor_theme=false
