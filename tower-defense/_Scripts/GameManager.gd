@@ -11,7 +11,7 @@ var BuildPosition : Vector3 = Vector3(0, -1000 ,0) #position pour placer les tou
 
 signal on_new_turret_selected(selected_turret : tourelle)
 
-func _input(event: InputEvent) -> void:
+func _unhandled_input(event: InputEvent) -> void:
 	if GameMode == States.BASIC :
 		basic_input(event)
 	else :
