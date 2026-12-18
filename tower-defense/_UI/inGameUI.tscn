@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://l25bmdcm6k8j"]
 
 [ext_resource type="PackedScene" uid="uid://dsh72pormxgt4" path="res://_UI/turretButton.tscn" id="1_1gukj"]
+[ext_resource type="Script" uid="uid://csih2cvtb06rn" path="res://_Scripts/Shop_Manager.gd" id="2_abvhb"]
+[ext_resource type="PackedScene" uid="uid://cac6p04isak3j" path="res://_Scenes/mortier.tscn" id="2_tbmmf"]
 
 [node name="InGameUi" type="CanvasLayer" unique_id=673859734]
 
@@ -13,6 +15,7 @@ alignment = 1
 
 [node name="Button" parent="VBoxContainer" unique_id=78248291 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+turret_to_build = ExtResource("2_tbmmf")
 
 [node name="Button2" parent="VBoxContainer" unique_id=1633375516 instance=ExtResource("1_1gukj")]
 layout_mode = 2
@@ -22,6 +25,14 @@ layout_mode = 2
 
 [node name="Button4" parent="VBoxContainer" unique_id=1754911301 instance=ExtResource("1_1gukj")]
 layout_mode = 2
+
+[node name="ShopManager" type="Node" parent="." unique_id=1967838191]
+script = ExtResource("2_abvhb")
+
+[connection signal="on_turret_button_pressed" from="VBoxContainer/Button" to="ShopManager" method="enable_build_mode"]
+[connection signal="on_turret_button_pressed" from="VBoxContainer/Button2" to="ShopManager" method="enable_build_mode"]
+[connection signal="on_turret_button_pressed" from="VBoxContainer/Button3" to="ShopManager" method="enable_build_mode"]
+[connection signal="on_turret_button_pressed" from="VBoxContainer/Button4" to="ShopManager" method="enable_build_mode"]
 
 [editable path="VBoxContainer/Button"]
 [editable path="VBoxContainer/Button2"]

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dyagwv0jt18yk"]
+
+[ext_resource type="Script" uid="uid://di26oq5axymw2" path="res://_Scripts/placement_ground.gd" id="1_sibxo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_paa24"]
+size = Vector3(50, 0.1, 50)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_paa24"]
+size = Vector2(50, 50)
+
+[node name="Ground" type="StaticBody3D" unique_id=790720167]
+script = ExtResource("1_sibxo")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2006404475]
+shape = SubResource("BoxShape3D_paa24")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=976874747]
+mesh = SubResource("PlaneMesh_paa24")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]

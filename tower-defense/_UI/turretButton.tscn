@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dsh72pormxgt4"]
 
 [ext_resource type="Theme" uid="uid://bwptglhqqe784" path="res://_Assets/SVG_UI/Button Main/turret_button_theme.tres" id="1_qp0ik"]
+[ext_resource type="Script" uid="uid://dqu2rlu0yg1b7" path="res://_Scripts/UI/turret_button.gd" id="2_2cpo5"]
 [ext_resource type="Texture2D" uid="uid://p60xj8mo8k88" path="res://_Assets/icon.svg" id="2_8byji"]
 [ext_resource type="Texture2D" uid="uid://bdcgi3pgv88kt" path="res://_Assets/SVG_UI/Button Main/tooltip_atlas.tres" id="3_iu45i"]
 
@@ -11,12 +12,12 @@ offset_right = 250.0
 offset_bottom = 90.0
 mouse_filter = 1
 theme = ExtResource("1_qp0ik")
+script = ExtResource("2_2cpo5")
 
 [node name="Button" type="Button" parent="." unique_id=78248291]
 custom_minimum_size = Vector2(120, 120)
 layout_mode = 2
 size_flags_horizontal = 0
-mouse_filter = 1
 icon = ExtResource("2_8byji")
 icon_alignment = 1
 expand_icon = true
@@ -56,3 +57,4 @@ vertical_alignment = 1
 
 [connection signal="mouse_entered" from="." to="MarginContainer" method="show"]
 [connection signal="mouse_exited" from="." to="MarginContainer" method="hide"]
+[connection signal="pressed" from="Button" to="." method="press_button"]
