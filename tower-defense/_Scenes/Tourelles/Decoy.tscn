@@ -1,15 +1,11 @@
 [gd_scene format=3 uid="uid://0hpjs8220h0k"]
 
 [ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="1_ac7w6"]
+[ext_resource type="PackedScene" uid="uid://dy7yfj3y2r023" path="res://3D_Assets/Tourettes/Decoy/Decoy_1/decoy_1.tscn" id="2_0i3du"]
 [ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_x2uca"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_7oqxs"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ry547"]
-vertex_color_use_as_albedo = true
-albedo_color = Color(0, 1, 1, 1)
+size = Vector3(1, 1.9295654, 1)
 
 [node name="Decoy" type="Node3D" unique_id=1419036821]
 script = ExtResource("1_ac7w6")
@@ -18,12 +14,10 @@ script = ExtResource("1_ac7w6")
 script = ExtResource("1_ac7w6")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=195967619]
-transform = Transform3D(1, 0, 0, 0, 2.3503509, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 2.3503509, 0, 0, 0, 1, 0, 2.2721684, 0)
 shape = SubResource("BoxShape3D_kvad8")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1876792451]
-mesh = SubResource("CylinderMesh_7oqxs")
-surface_material_override/0 = SubResource("StandardMaterial3D_ry547")
+[node name="Decoy_1" parent="CharacterBody3D" unique_id=713510330 instance=ExtResource("2_0i3du")]
 
 [node name="Damageable" type="Node3D" parent="." unique_id=1520888978]
 script = ExtResource("2_x2uca")

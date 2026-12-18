@@ -1,0 +1,195 @@
+[gd_scene format=3 uid="uid://bids3c2nbvg4"]
+
+[ext_resource type="PackedScene" uid="uid://cemdbfxf82fy0" path="res://3D_Assets/Ennemis/Gros_robot/robot_avec_anim.fbx" id="1_3hcyu"]
+[ext_resource type="Script" uid="uid://c6agfbxcks1p6" path="res://3D_Assets/Ennemis/Gros_robot/robot_anim.gd" id="2_fmt5c"]
+[ext_resource type="Animation" uid="uid://56vxycbbh77j" path="res://animations/attack.res" id="2_x68o6"]
+[ext_resource type="Animation" uid="uid://c8iium0436k4s" path="res://animations/walk.res" id="4_fmt5c"]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fmt5c"]
+_data = {
+&"attack": ExtResource("2_x68o6"),
+&"walk": ExtResource("4_fmt5c")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fmt5c"]
+animation = &"grorobot/walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_d8ofd"]
+animation = &"grorobot/attack"
+
+[sub_resource type="AnimationNodeBlendSpace1D" id="AnimationNodeBlendSpace1D_rwbl6"]
+blend_point_0/node = SubResource("AnimationNodeAnimation_fmt5c")
+blend_point_0/pos = 0.0
+blend_point_0/name = &"grorobot_walk"
+blend_point_1/node = SubResource("AnimationNodeAnimation_d8ofd")
+blend_point_1/pos = 1.0
+blend_point_1/name = &"grorobot_attack"
+
+[node name="robot_avec_anim" unique_id=1522456429 node_paths=PackedStringArray("animation") instance=ExtResource("1_3hcyu")]
+script = ExtResource("2_fmt5c")
+animation = NodePath("AnimationTree")
+
+[node name="polySurface257" parent="." index="0" unique_id=356696683]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="QuickRigCharacter_Reference" parent="." index="1" unique_id=900722541]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.08570968, -0.065754205, 0.1279105)
+
+[node name="Skeleton3D" parent="QuickRigCharacter_Reference" index="0" unique_id=1760457559]
+bones/0/position = Vector3(0.00037389714, 4.767999, -0.10058129)
+bones/0/rotation = Quaternion(0.48887748, 0.49348313, 0.50598043, 0.5113287)
+bones/1/rotation = Quaternion(0.075090684, 0.0007154126, 0.98967296, 0.12210009)
+bones/2/position = Vector3(2.1377885, -9.8724115e-05, -1.0421682e-06)
+bones/2/rotation = Quaternion(0.05662159, 0.023832113, 0.38547263, 0.92067206)
+bones/3/position = Vector3(2.3049657, -3.2221396e-07, -1.2999055e-07)
+bones/3/rotation = Quaternion(0.009553369, 0.07538075, -0.7378481, 0.67067623)
+bones/4/rotation = Quaternion(0.017754307, -0.014864726, 0.003986219, 0.999724)
+bones/5/rotation = Quaternion(0.02250755, -0.07661072, -0.36991242, 0.925629)
+bones/6/position = Vector3(-2.1377878, 7.557176e-05, 7.4461555e-06)
+bones/6/rotation = Quaternion(0.018711139, 0.012625356, 0.5538442, 0.8323144)
+bones/7/position = Vector3(-2.3049674, 2.6200287e-06, 1.035763e-06)
+bones/7/rotation = Quaternion(-0.011167195, 0.058531407, -0.6091335, 0.7908261)
+bones/8/rotation = Quaternion(0.098855294, -0.09586589, -3.6221777e-06, 0.9904734)
+bones/9/rotation = Quaternion(0.0030492742, -2.126583e-05, -0.006973861, 0.99997103)
+bones/10/rotation = Quaternion(0.027999967, 3.0107828e-06, -8.4581984e-08, 0.9996079)
+bones/11/rotation = Quaternion(0.027999885, 1.4612232e-06, 5.21663e-05, 0.9996079)
+bones/13/rotation = Quaternion(0.817083, -0.49455374, -0.027808752, 0.29498944)
+bones/14/position = Vector3(1.8967183, -1.0224438e-05, -7.511035e-05)
+bones/14/rotation = Quaternion(-0.00035572943, 0.0038626085, 0.48832902, 0.872651)
+bones/15/position = Vector3(1.1704876, -8.136049e-06, -5.6541836e-07)
+bones/15/rotation = Quaternion(0.0011870684, 1.2423035e-05, -5.297973e-05, 0.99999934)
+bones/17/rotation = Quaternion(0.82890016, -0.47018498, -0.25604618, 0.16214499)
+bones/18/position = Vector3(-1.896718, 4.9777096e-05, 0.00011320696)
+bones/18/rotation = Quaternion(5.675353e-05, 0.0011322984, 0.36442682, 0.9312313)
+bones/19/position = Vector3(-1.1704874, 4.2199727e-06, 6.033701e-07)
+bones/19/rotation = Quaternion(-0.00018074644, 1.6361538e-08, -9.052209e-05, 1)
+bones/20/position = Vector3(1.1270312, -8.9391347e-07, 1.7161484e-07)
+bones/20/rotation = Quaternion(-0.04711434, -0.00063878874, 0.010198141, 0.99883723)
+bones/21/position = Vector3(0.84994316, -4.0911033e-08, 1.2033435e-07)
+bones/21/rotation = Quaternion(-0.047117617, -0.00015791807, 1.8778182e-07, 0.9988894)
+
+[node name="QuickRigCharacter_Ctrl_Reference" parent="." index="2" unique_id=1710012787]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, -0.08570968, -0.065754205, 0.1279105)
+
+[node name="QuickRigCharacter_Ctrl_HipsEffector" parent="QuickRigCharacter_Ctrl_Reference" index="0" unique_id=166428092]
+transform = Transform3D(0.9993891, 0.00056926766, -0.034943353, -0.0005684692, 0.9999998, 3.2785363e-05, 0.034943365, -1.2901113e-05, 0.9993893, 4.8599464e-05, 4.738, -0.09177082)
+
+[node name="QuickRigCharacter_Ctrl_LeftAnkleEffector" parent="QuickRigCharacter_Ctrl_Reference" index="1" unique_id=1531007374]
+transform = Transform3D(0.98186374, 0.10756828, -0.15611753, -0.05462755, 0.94905156, 0.31034967, 0.18154739, -0.2961928, 0.9377155, 1.2463942, 0.7331962, -0.6938626)
+
+[node name="QuickRigCharacter_Ctrl_RightAnkleEffector" parent="QuickRigCharacter_Ctrl_Reference" index="2" unique_id=1712380969]
+transform = Transform3D(0.9997448, 0.02258049, -0.00055313855, -0.022405172, 0.99449116, 0.10239779, 0.0028622837, -0.10235929, 0.9947433, -1.2463921, 1.13189, 0.44268405)
+
+[node name="QuickRigCharacter_Ctrl_LeftWristEffector" parent="QuickRigCharacter_Ctrl_Reference" index="3" unique_id=98991322]
+transform = Transform3D(-0.36014634, 0.40446404, -0.8406565, -0.71581554, 0.45806584, 0.5270518, 0.5982495, 0.79157084, 0.124550916, 1.9220744, 4.469108, 0.805015)
+
+[node name="QuickRigCharacter_Ctrl_RightWristEffector" parent="QuickRigCharacter_Ctrl_Reference" index="4" unique_id=968376255]
+transform = Transform3D(-0.08963642, -0.8170945, -0.56949276, 0.99563444, -0.08845442, -0.029797554, -0.026026737, -0.5696776, 0.8214561, -1.9785657, 4.105455, -0.34519967)
+
+[node name="QuickRigCharacter_Ctrl_LeftKneeEffector" parent="QuickRigCharacter_Ctrl_Reference" index="5" unique_id=1734622389]
+transform = Transform3D(0.9888594, -0.13486739, -0.06298995, 0.085727744, 0.86194736, -0.4996973, 0.121686906, 0.48873043, 0.8639067, 0.9350003, 2.6786451, 0.44343862)
+
+[node name="QuickRigCharacter_Ctrl_RightKneeEffector" parent="QuickRigCharacter_Ctrl_Reference" index="6" unique_id=1841012511]
+transform = Transform3D(0.98986137, 0.125894, -0.06576542, -0.14170304, 0.907014, -0.3965423, 0.009727857, 0.40184107, 0.91565776, -0.95637095, 3.2296777, 1.3558562)
+
+[node name="QuickRigCharacter_Ctrl_LeftElbowEffector" parent="QuickRigCharacter_Ctrl_Reference" index="7" unique_id=658701451]
+transform = Transform3D(-0.36026734, 0.40641192, -0.83966464, -0.7157714, 0.4568005, 0.52820885, 0.5982295, 0.79130435, 0.12632771, 2.3431668, 5.299001, 0.106210664)
+
+[node name="QuickRigCharacter_Ctrl_RightElbowEffector" parent="QuickRigCharacter_Ctrl_Reference" index="8" unique_id=451450331]
+transform = Transform3D(-0.08530303, -0.8168092, -0.57056653, 0.99592763, -0.08667149, -0.024820209, -0.029178478, -0.57036024, 0.82087624, -2.1856165, 5.2437325, -0.5011107)
+
+[node name="QuickRigCharacter_Ctrl_ChestOriginEffector" parent="QuickRigCharacter_Ctrl_Reference" index="9" unique_id=1015364443]
+transform = Transform3D(0.99958533, 0.0007005497, -0.028787874, -0.00070001837, 0.99999976, 2.8533012e-05, 0.028787887, -8.369139e-06, 0.99958557, 0.0007336631, 5.1577034, -0.10445446)
+
+[node name="QuickRigCharacter_Ctrl_ChestEndEffector" parent="QuickRigCharacter_Ctrl_Reference" index="10" unique_id=668004791]
+transform = Transform3D(0.99665207, 0.0033434443, 0.08169079, -0.0033381896, 0.9999944, -0.00020090498, -0.081691004, -7.246696e-05, 0.99665767, 0.001558861, 6.8705893, -0.16452628)
+
+[node name="QuickRigCharacter_Ctrl_LeftFootEffector" parent="QuickRigCharacter_Ctrl_Reference" index="11" unique_id=1291509171]
+transform = Transform3D(0.9851406, 0.05968201, -0.16104692, -0.008288799, 0.95311093, 0.30250776, 0.17154986, -0.2966778, 0.93944293, 1.1117303, 0.4030834, -0.061433755)
+
+[node name="QuickRigCharacter_Ctrl_RightFootEffector" parent="QuickRigCharacter_Ctrl_Reference" index="12" unique_id=1028595362]
+transform = Transform3D(0.9562894, 0.29241553, -0.0019029956, -0.2906549, 0.95120573, 0.10357315, 0.032096535, -0.098492794, 0.99461997, -1.2577567, 0.69117653, 1.0100331)
+
+[node name="QuickRigCharacter_Ctrl_LeftShoulderEffector" parent="QuickRigCharacter_Ctrl_Reference" index="13" unique_id=337984437]
+transform = Transform3D(0.5237888, 0.40696847, -0.74834615, -0.8279721, 0.44975886, -0.33493167, 0.20026864, 0.7950432, 0.5725372, 1.3512188, 6.866025, -0.2767425)
+
+[node name="QuickRigCharacter_Ctrl_RightShoulderEffector" parent="QuickRigCharacter_Ctrl_Reference" index="14" unique_id=1347102076]
+transform = Transform3D(0.44361466, -0.5087665, 0.7378095, 0.8646359, 0.026338212, -0.50170827, 0.23581976, 0.86050165, 0.45158172, -1.3481011, 6.875154, -0.05229509)
+
+[node name="QuickRigCharacter_Ctrl_HeadEffector" parent="QuickRigCharacter_Ctrl_Reference" index="15" unique_id=1773515516]
+transform = Transform3D(0.99444735, 0.003339967, -0.10518185, -0.0033098767, 0.99999434, 0.00046063063, 0.1051828, -0.00010993392, 0.9944529, 0.0063167787, 7.913495, -0.15278813)
+
+[node name="QuickRigCharacter_Ctrl_LeftHipEffector" parent="QuickRigCharacter_Ctrl_Reference" index="16" unique_id=101352976]
+transform = Transform3D(0.9890577, -0.13888414, -0.049758844, 0.14664619, 0.96237075, 0.22877374, 0.01611341, -0.23356739, 0.9722071, 0.6370872, 4.7376347, -0.06943294)
+
+[node name="QuickRigCharacter_Ctrl_RightHipEffector" parent="QuickRigCharacter_Ctrl_Reference" index="17" unique_id=946193388]
+transform = Transform3D(0.98588175, 0.14986204, 0.07468978, -0.15942849, 0.7037823, 0.69229543, 0.051183455, -0.69442916, 0.71773845, -0.63698995, 4.7383647, -0.1141087)
+
+[node name="QuickRigCharacter_Ctrl_Hips" parent="QuickRigCharacter_Ctrl_Reference" index="18" unique_id=822000428]
+transform = Transform3D(0.99938667, 0.00057220936, -0.035013907, -0.00057142007, 0.9999998, 3.2548676e-05, 0.035013918, -1.2521063e-05, 0.99938685, 0.0003745531, 4.76802, -0.1005812)
+
+[node name="QuickRigCharacter_Ctrl_LeftUpLeg" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips" index="0" unique_id=1809612373]
+transform = Transform3D(0.9887985, -0.14830019, -0.016867403, 0.14810835, 0.96091783, 0.23388204, -0.01847657, -0.2337604, 0.9721187, 0.63743436, -0.030020759, 0.008815463)
+
+[node name="QuickRigCharacter_Ctrl_LeftLeg" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_LeftUpLeg" index="0" unique_id=1551515287]
+transform = Transform3D(0.99245906, 0.00022021681, -0.12257598, -0.08426749, 0.727437, -0.68098044, 0.089016356, 0.6861744, 0.7219701, 1.4210854e-16, -2.1377904, 0)
+
+[node name="QuickRigCharacter_Ctrl_LeftFoot" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_LeftUpLeg/QuickRigCharacter_Ctrl_LeftLeg" index="0" unique_id=1831796014]
+transform = Transform3D(0.98847574, 0.1505824, -0.0155127635, -0.087509125, 0.6520268, 0.75312895, 0.12352271, -0.74309224, 0.65769, 7.105427e-17, -2.3049695, 0)
+
+[node name="QuickRigCharacter_Ctrl_LeftToeBase" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_LeftUpLeg/QuickRigCharacter_Ctrl_LeftLeg/QuickRigCharacter_Ctrl_LeftFoot" index="0" unique_id=1454241442]
+transform = Transform3D(0.99892706, -0.046200596, -0.003199769, 0.046173602, 0.998901, -0.008050674, 0.0035681985, 0.007894292, 0.99996245, 3.4332282e-07, -0.5008513, 0.51633346)
+
+[node name="QuickRigCharacter_Ctrl_RightUpLeg" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips" index="1" unique_id=826492015]
+transform = Transform3D(0.9873228, 0.12478967, 0.09808793, -0.1578639, 0.7077278, 0.6886221, 0.016513377, -0.6953769, 0.71845555, -0.63743436, -0.030020759, 0.008815463)
+
+[node name="QuickRigCharacter_Ctrl_RightLeg" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_RightUpLeg" index="0" unique_id=738700448]
+transform = Transform3D(0.9989806, -0.00028835237, 0.04514172, 0.041698914, 0.38896823, -0.920307, -0.01729332, 0.9212512, 0.3885837, -1.5258793e-07, -2.1377904, 2.0911699e-05)
+
+[node name="QuickRigCharacter_Ctrl_RightFoot" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_RightUpLeg/QuickRigCharacter_Ctrl_RightLeg" index="0" unique_id=503514279]
+transform = Transform3D(0.99280494, -0.11960877, -0.0056667347, 0.106823854, 0.86331666, 0.49322698, -0.05410209, -0.4902835, 0.86988217, 7.6293965e-08, -2.3049695, 0)
+
+[node name="QuickRigCharacter_Ctrl_RightToeBase" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_RightUpLeg/QuickRigCharacter_Ctrl_RightLeg/QuickRigCharacter_Ctrl_RightFoot" index="0" unique_id=1817818316]
+transform = Transform3D(0.96209043, 0.2727306, 9.843722e-07, -0.2727306, 0.96209043, 7.850076e-11, -9.470336e-07, -2.6854391e-07, 1, -4.325868e-05, -0.5008513, 0.5163334)
+
+[node name="QuickRigCharacter_Ctrl_Spine" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips" index="2" unique_id=1314350694]
+transform = Transform3D(0.9999817, 0.0001442323, 0.006052916, -0.00014423735, 1, 4.0021862e-07, -0.006052916, -1.2732678e-06, 0.9999817, 0, 0.38968363, -0.0038707457)
+
+[node name="QuickRigCharacter_Ctrl_Spine1" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine" index="0" unique_id=1557300788]
+transform = Transform3D(0.99843234, 0.0013306671, 0.05595555, -0.0013306609, 0.9999991, -3.7370566e-05, -0.05595555, -3.714588e-05, 0.99843323, 0, 0.38956797, -0.009304878)
+
+[node name="QuickRigCharacter_Ctrl_Spine2" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1" index="0" unique_id=1090892392]
+transform = Transform3D(0.9984324, 0.0013306611, 0.055955462, -0.0013306611, 0.9999991, -3.7258076e-05, -0.055955462, -3.7258083e-05, 0.9984333, 1.7763568e-17, 0.38956735, -0.009304879)
+
+[node name="QuickRigCharacter_Ctrl_LeftArm" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_LeftShoulder" parent_id_path=PackedInt32Array(1023237029) index="0" unique_id=936163867]
+transform = Transform3D(0.5093316, 0.33719265, -0.7917591, -0.82455885, 0.45458224, -0.3368349, 0.24634135, 0.8244126, 0.5095683, 0.81303763, 0, 1.3322676e-17)
+
+[node name="QuickRigCharacter_Ctrl_LeftForeArm" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_LeftShoulder/QuickRigCharacter_Ctrl_LeftArm" index="0" unique_id=83471463]
+transform = Transform3D(0.5230257, -0.0063452935, -0.85229325, 0.007072751, 0.99997014, -0.0031044167, 0.85228753, -0.004404368, 0.523055, 1.8967195, 0, 1.7763568e-17)
+
+[node name="QuickRigCharacter_Ctrl_LeftHand" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_LeftShoulder/QuickRigCharacter_Ctrl_LeftArm/QuickRigCharacter_Ctrl_LeftForeArm" index="0" unique_id=963447125]
+transform = Transform3D(1, -2.4287048e-05, 0.00010933903, 2.4546607e-05, 0.9999972, -0.0023745093, -0.00010928105, 0.0023745121, 0.9999972, 1.1704873, 1.1368684e-15, -8.881784e-18)
+
+[node name="QuickRigCharacter_Ctrl_RightArm" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_RightShoulder" parent_id_path=PackedInt32Array(99841189) index="0" unique_id=1234449317]
+transform = Transform3D(0.42695078, -0.5769297, 0.6963226, 0.86240137, 0.028172106, -0.50544053, 0.27198675, 0.8163078, 0.5095731, -0.81303763, 1.1368684e-15, -4.440892e-18)
+
+[node name="QuickRigCharacter_Ctrl_RightForeArm" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_RightShoulder/QuickRigCharacter_Ctrl_RightArm" index="0" unique_id=1652897292]
+transform = Transform3D(0.73436886, 0.0021344738, 0.67874724, -0.002052872, 0.9999975, -0.0009236176, -0.6787475, -0.00071510515, 0.7343714, -1.8967195, 2.2737367e-15, -4.440892e-18)
+
+[node name="QuickRigCharacter_Ctrl_RightHand" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_RightShoulder/QuickRigCharacter_Ctrl_RightArm/QuickRigCharacter_Ctrl_RightForeArm" index="0" unique_id=543577238]
+transform = Transform3D(1, -8.694649e-09, -0.00017799166, 7.306174e-08, 0.99999994, 0.00036162982, 0.00017799165, -0.00036162982, 0.99999994, -1.1704873, 0, -4.440892e-18)
+
+[node name="QuickRigCharacter_Ctrl_Neck" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2" index="2" unique_id=1187960469]
+transform = Transform3D(0.99556035, -2.36311e-07, -0.094125636, 6.875791e-07, 1, 4.761885e-06, 0.094125636, -4.8054626e-06, 0.99556035, 0, 1.1267251, -0.026794335)
+
+[node name="QuickRigCharacter_Ctrl_Head" parent="QuickRigCharacter_Ctrl_Reference/QuickRigCharacter_Ctrl_Hips/QuickRigCharacter_Ctrl_Spine/QuickRigCharacter_Ctrl_Spine1/QuickRigCharacter_Ctrl_Spine2/QuickRigCharacter_Ctrl_Neck" index="0" unique_id=1311425865]
+transform = Transform3D(0.9955605, 6.15183e-08, -0.09412382, -9.235197e-08, 1, -3.2323032e-07, 0.09412382, 3.3048786e-07, 0.9955605, 0, 0.8499514, -0.002848459)
+
+[node name="AnimationPlayer" parent="." index="3" unique_id=677425269]
+libraries/grorobot = SubResource("AnimationLibrary_fmt5c")
+autoplay = &"grorobot/walk"
+
+[node name="AnimationTree" type="AnimationTree" parent="." index="4" unique_id=944987047]
+tree_root = SubResource("AnimationNodeBlendSpace1D_rwbl6")
+anim_player = NodePath("../AnimationPlayer")
+parameters/blend_position = 0.0

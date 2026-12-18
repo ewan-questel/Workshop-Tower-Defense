@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bt1ccyw0sh3xw"]
+
+[ext_resource type="Script" uid="uid://dcup47ktf02y0" path="res://_Scripts/mob.gd" id="1_2vr6k"]
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_hvcx4"]
+[ext_resource type="PackedScene" uid="uid://bbxtjjhtmwl3w" path="res://_Scenes/Game_scenes/AttackBehavior.tscn" id="4_3rivi"]
+[ext_resource type="PackedScene" uid="uid://bids3c2nbvg4" path="res://3D_Assets/Ennemis/Gros_robot/robot_avec_anim.tscn" id="4_51h6a"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_3rivi"]
+radius = 4.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+size = Vector3(1, 5.151428, 0.5633545)
+
+[node name="Gros_robot" type="CharacterBody3D" unique_id=1041106381]
+collision_layer = 2
+collision_mask = 12
+script = ExtResource("1_2vr6k")
+points = 10
+moveSpeed = 10
+metadata/_custom_type_script = "uid://dcup47ktf02y0"
+
+[node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("4_3rivi")]
+damage = 5
+attack_speed = 3.0
+
+[node name="Area3D" parent="AttackBehavior" index="0" unique_id=300022010]
+collision_mask = 12
+
+[node name="CollisionShape3D" parent="AttackBehavior/Area3D" index="0" unique_id=1552289051]
+shape = SubResource("CylinderShape3D_3rivi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=614242232]
+transform = Transform3D(2.5353558, 0, 0, 0, 1, 0, 0, 0, 2.4333987, 0, 2.075714, 0.23035897)
+shape = SubResource("BoxShape3D_kvad8")
+
+[node name="Damageable" type="Node3D" parent="." unique_id=1059040276]
+script = ExtResource("2_hvcx4")
+HP = 32
+metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
+
+[node name="robot_avec_anim" parent="." unique_id=1522456429 instance=ExtResource("4_51h6a")]
+
+[connection signal="on_attack_finished" from="AttackBehavior" to="." method="resume_movement"]
+[connection signal="on_attack_finished" from="AttackBehavior" to="robot_avec_anim" method="stop_attack_anim"]
+[connection signal="on_attack_started" from="AttackBehavior" to="." method="stop_movement"]
+[connection signal="on_attack_started" from="AttackBehavior" to="robot_avec_anim" method="start_attack_anim"]
+[connection signal="onDeath" from="Damageable" to="." method="_on_damageable_on_death"]
+
+[editable path="AttackBehavior"]
