@@ -19,7 +19,7 @@ var timer : Timer
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	timer = $Timer
-	waveIndex = 1
+	waveIndex = 0
 	spawnWave(waveArray)
 	pass # Replace with function body.
 	

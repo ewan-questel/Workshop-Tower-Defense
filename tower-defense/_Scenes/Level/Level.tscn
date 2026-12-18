@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://bruq568t7ic6e"]
 
-[ext_resource type="PackedScene" uid="uid://84vls44lxuax" path="res://_Scenes/BaseGPE.tscn" id="1_rh07n"]
 [ext_resource type="PackedScene" uid="uid://br3vbe045woir" path="res://_Scenes/camera/main_camera.tscn" id="2_ooxir"]
 [ext_resource type="Script" uid="uid://csjccrhj5wnx7" path="res://addons/phantom_camera/scripts/phantom_camera/phantom_camera_3d.gd" id="3_47kh1"]
 [ext_resource type="Script" uid="uid://8umksf8e80fw" path="res://addons/phantom_camera/scripts/resources/tween_resource.gd" id="4_j44r1"]
 [ext_resource type="Script" uid="uid://b8hhnqsugykly" path="res://addons/phantom_camera/scripts/resources/camera_3d_resource.gd" id="5_rloig"]
 [ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="6_47kh1"]
 [ext_resource type="PackedScene" uid="uid://cac6p04isak3j" path="res://_Scenes/mortier.tscn" id="7_j44r1"]
+[ext_resource type="PackedScene" uid="uid://l25bmdcm6k8j" path="res://_UI/inGameUI.tscn" id="8_qbx2v"]
 [ext_resource type="PackedScene" uid="uid://dpr70d8quoa2b" path="res://_Scenes/Drone1.tscn" id="8_rloig"]
 
 [sub_resource type="Resource" id="Resource_qbx2v"]
@@ -23,14 +23,12 @@ size = Vector2(50, 50)
 
 [node name="Level" type="Node3D" unique_id=1902139274]
 
-[node name="BaseGpe" parent="." unique_id=64279228 instance=ExtResource("1_rh07n")]
-
 [node name="Camera3D" parent="." unique_id=1334888545 instance=ExtResource("2_ooxir")]
-transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, 0, 5.348542, 3)
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, 0, 14.815979, 7.257386)
 top_level = true
 
 [node name="PhantomCamera3D" type="Node3D" parent="." unique_id=854976388]
-transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, 0, 5.348542, 3)
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.8660254, 0, -0.8660254, 0.49999997, 0, 14.815979, 7.257386)
 script = ExtResource("3_47kh1")
 tween_resource = SubResource("Resource_qbx2v")
 camera_3d_resource = SubResource("Resource_0wj6q")
@@ -56,3 +54,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30565357, -0.6491089, -17.1
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1001888431]
 transform = Transform3D(1, 0, 0, 0, 1.1924881e-08, 1, 0, -1, 1.1924881e-08, 0, 10, 0)
 light_energy = 2.857
+
+[node name="InGameUi" parent="." unique_id=673859734 instance=ExtResource("8_qbx2v")]

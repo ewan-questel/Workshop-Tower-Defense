@@ -6,11 +6,11 @@ var can_move : bool = true
 
 func _physics_process(delta: float) -> void:
 	if !can_move : return
-	var direction = (Base.global_position - global_position)
+	var direction = (BaseGpe.global_position - global_position)
 	direction = direction.limit_length(1)
 	velocity = direction * moveSpeed
 	move_and_collide(velocity*delta)
-	look_at(Base.global_position, Vector3.UP, true)
+	look_at(BaseGpe.global_position, Vector3.UP, true)
 
 func _on_damageable_on_death() -> void:
 	queue_free()

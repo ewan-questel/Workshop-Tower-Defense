@@ -1,14 +1,16 @@
 [gd_resource type="Resource" script_class="WaveResource" format=3 uid="uid://uqyrpwn6sp7t"]
 
-[ext_resource type="PackedScene" uid="uid://bi2yll583tc4l" path="res://_Scenes/SpawnerScenes/mob001.tscn" id="1_lhagg"]
+[ext_resource type="PackedScene" uid="uid://bt1ccyw0sh3xw" path="res://_Scenes/Mobs/Gros_Robot.tscn" id="1_mb5sr"]
 [ext_resource type="Script" uid="uid://ehgglhqb3qg2" path="res://_Scripts/WaveScripts/WaveRessource.gd" id="1_s25mq"]
-[ext_resource type="PackedScene" uid="uid://vxl1uuxfi632" path="res://_Scenes/SpawnerScenes/mob002.tscn" id="2_mb5sr"]
+[ext_resource type="PackedScene" uid="uid://civbd5klvepas" path="res://_Scenes/Mobs/Mecha.tscn" id="2_3nsol"]
+[ext_resource type="PackedScene" uid="uid://dpr70d8quoa2b" path="res://_Scenes/Drone1.tscn" id="3_kdqdg"]
 
 [resource]
 script = ExtResource("1_s25mq")
 mobAmount = Dictionary[PackedScene, int]({
-ExtResource("1_lhagg"): 10,
-ExtResource("2_mb5sr"): 20
+ExtResource("1_mb5sr"): 15,
+ExtResource("2_3nsol"): 10,
+ExtResource("3_kdqdg"): 10
 })
 mobSpawnRate = 2
 spawnerAmount = 3
