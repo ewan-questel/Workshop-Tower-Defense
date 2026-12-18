@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://bwwmdm4o22707" path="res://_Scenes/Game_scenes/Base.tscn" id="1_pj7om"]
 [ext_resource type="PackedScene" uid="uid://civbd5klvepas" path="res://_Scenes/Mobs/Mecha.tscn" id="2_ene1h"]
 [ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="3_y34cy"]
+[ext_resource type="PackedScene" uid="uid://c511lawh2gu5e" path="res://_Scenes/Mobs/Mini_justicier.tscn" id="4_ene1h"]
 
 [node name="Main" type="Node3D" unique_id=1615373763]
 
@@ -22,3 +23,9 @@ transform = Transform3D(1, 0, 0, 0, 0.17329025, 0.9848708, 0, -0.9848708, 0.1732
 
 [node name="Mitraillette" parent="." unique_id=1419036821 instance=ExtResource("3_y34cy")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.40588, 0, -5.1283197)
+
+[node name="Mobs" parent="." unique_id=1041106381 instance=ExtResource("4_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.988757, 0, -15.564374)
+
+[node name="Mitraillette2" parent="." unique_id=1912511616 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1452503, 0, -18.777994)

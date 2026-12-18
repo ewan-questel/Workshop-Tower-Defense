@@ -7,7 +7,7 @@ func _physics_process(delta: float) -> void:
 	var direction = (Base.global_position - global_position).normalized() * moveSpeed
 	direction = direction.clampf(0, (Base.global_position - global_position).length())
 	velocity = direction
-	move_and_slide()
+	move_and_collide(velocity*delta)
 
 func _on_damageable_on_death() -> void:
 	queue_free()
