@@ -1,0 +1,14 @@
+[gd_resource type="Theme" format=3 uid="uid://bwptglhqqe784"]
+
+[ext_resource type="StyleBox" uid="uid://bhwfxpbpqti7d" path="res://_Assets/SVG_UI/Button Main/turret_button_stylebox.tres" id="1_g8idg"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_iu45i"]
+
+[resource]
+Button/styles/disabled = ExtResource("1_g8idg")
+Button/styles/focus = ExtResource("1_g8idg")
+Button/styles/hover = ExtResource("1_g8idg")
+Button/styles/normal = ExtResource("1_g8idg")
+Button/styles/pressed = ExtResource("1_g8idg")
+PanelContainer/styles/panel = SubResource("StyleBoxEmpty_iu45i")
+RichTextLabel/font_sizes/normal_font_size = 8

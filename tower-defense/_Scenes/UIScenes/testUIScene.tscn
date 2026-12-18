@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://djsx8bh0rer58"]
+
+[ext_resource type="PackedScene" uid="uid://l25bmdcm6k8j" path="res://_UI/inGameUI.tscn" id="1_8vsv5"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_apyla"]
+
+[node name="TestUiScene" type="Node" unique_id=1207338752]
+
+[node name="InGameUi" parent="." unique_id=673859734 instance=ExtResource("1_8vsv5")]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1029224029]
+transform = Transform3D(30, 0, 0, 0, 30, 0, 0, 0, 30, 0, 0, 0)
+mesh = SubResource("PlaneMesh_apyla")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=912518329]
+transform = Transform3D(1, 0, 0, 0, 0.95951533, 0.28165632, 0, -0.28165632, 0.95951533, 0, 7.89734, 14.816286)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=504528299]
+transform = Transform3D(1, 0, 0, 0, 0.028542412, 0.9995926, 0, -0.9995926, 0.028542412, 0, 10.970809, 0)

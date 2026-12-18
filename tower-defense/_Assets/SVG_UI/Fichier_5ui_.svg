@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 184.55 366.95">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Dégradé_sans_nom_27);
+        fill-opacity: .3;
+      }
+
+      .cls-2 {
+        fill: #dadce0;
+      }
+
+      .cls-3 {
+        fill: #e2666f;
+      }
+
+      .cls-4 {
+        mask: url(#mask-1);
+      }
+
+      .cls-5 {
+        mask: url(#mask);
+      }
+
+      .cls-6 {
+        fill: url(#Dégradé_sans_nom_69);
+      }
+
+      .cls-7 {
+        fill: url(#Blanc_Noir);
+      }
+
+      .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12 {
+        mix-blend-mode: color-dodge;
+      }
+
+      .cls-7, .cls-11, .cls-12 {
+        opacity: .15;
+      }
+
+      .cls-13 {
+        opacity: .4;
+      }
+
+      .cls-14 {
+        filter: url(#luminosity-noclip-2);
+      }
+
+      .cls-15 {
+        fill: none;
+      }
+
+      .cls-8 {
+        fill: url(#Blanc_Noir-6);
+      }
+
+      .cls-8, .cls-9, .cls-10 {
+        opacity: .1;
+      }
+
+      .cls-9 {
+        fill: url(#Blanc_Noir-4);
+      }
+
+      .cls-16 {
+        fill: #3683d8;
+      }
+
+      .cls-17 {
+        isolation: isolate;
+      }
+
+      .cls-18 {
+        fill: url(#Dégradé_sans_nom_216);
+      }
+
+      .cls-19 {
+        fill: #c1272d;
+      }
+
+      .cls-10 {
+        fill: url(#Blanc_Noir-5);
+      }
+
+      .cls-20 {
+        fill: url(#Dégradé_sans_nom_228);
+      }
+
+      .cls-11 {
+        fill: url(#Blanc_Noir-2);
+      }
+
+      .cls-21 {
+        fill: #e1e2e5;
+      }
+
+      .cls-12 {
+        fill: url(#Blanc_Noir-3);
+      }
+
+      .cls-22 {
+        clip-path: url(#clippath);
+      }
+
+      .cls-23 {
+        filter: url(#luminosity-noclip);
+      }
+    </style>
+    <filter id="luminosity-noclip" x="23.28" y="-38.35" width="140.99" height="421.27" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="Dégradé_sans_nom_216" data-name="Dégradé sans nom 216" x1="232.49" y1="1059.29" x2="327.08" y2="1319.18" gradientTransform="translate(-186.0062 -1016.9468)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".5" stop-color="#181818"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mask" x="23.28" y="-38.35" width="140.99" height="421.27" maskUnits="userSpaceOnUse">
+      <g class="cls-23">
+        <rect class="cls-18" x="-116.85" y="101.79" width="421.27" height="140.99" transform="translate(266.07 78.5) rotate(90)"/>
+      </g>
+    </mask>
+    <filter id="luminosity-noclip-2" x="23.28" y="-38.35" width="140.99" height="421.27" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-color="#fff" result="bg"/>
+      <feBlend in="SourceGraphic" in2="bg"/>
+    </filter>
+    <linearGradient id="Dégradé_sans_nom_69" data-name="Dégradé sans nom 69" x1="91.29" y1="1080.4" x2="468.29" y2="1298.06" gradientTransform="translate(-186.0062 -1016.9468)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".05" stop-color="#ddd"/>
+      <stop offset=".18" stop-color="#989898"/>
+      <stop offset=".29" stop-color="#616161"/>
+      <stop offset=".38" stop-color="#393939"/>
+      <stop offset=".45" stop-color="#202020"/>
+      <stop offset=".5" stop-color="#181818"/>
+      <stop offset=".55" stop-color="#202020"/>
+      <stop offset=".62" stop-color="#393939"/>
+      <stop offset=".71" stop-color="#616161"/>
+      <stop offset=".82" stop-color="#989898"/>
+      <stop offset=".95" stop-color="#ddd"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="mask-1" x="23.28" y="-38.35" width="140.99" height="421.27" maskUnits="userSpaceOnUse">
+      <g class="cls-14">
+        <rect class="cls-6" x="-116.85" y="101.79" width="421.27" height="140.99" transform="translate(266.07 78.5) rotate(90)"/>
+      </g>
+    </mask>
+    <clipPath id="clippath">
+      <path class="cls-15" d="M155.13,351.14V15.81c-6.18-6.17-9.64-9.63-15.82-15.81H48.83c-6.17,6.18-9.63,9.64-15.81,15.81v335.33c6.18,6.18,9.64,9.64,15.81,15.81h90.48C145.49,360.78,148.95,357.32,155.13,351.14Z"/>
+    </clipPath>
+    <linearGradient id="Blanc_Noir" data-name="Blanc, Noir" x1="336.3" y1="1137.34" x2="389.28" y2="1229.1" gradientTransform="translate(1283.0121 -107.5014) rotate(90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <linearGradient id="Blanc_Noir-2" data-name="Blanc, Noir" x1="360.26" y1="1152.92" x2="407.65" y2="1235" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-3" data-name="Blanc, Noir" x1="374.17" y1="1156.87" x2="423.95" y2="1243.09" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-4" data-name="Blanc, Noir" x1="347.3" y1="1174.28" x2="378.27" y2="1192.16" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-5" data-name="Blanc, Noir" x1="374.23" y1="1188.35" x2="393.67" y2="1199.57" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Blanc_Noir-6" data-name="Blanc, Noir" x1="386.88" y1="1192.94" x2="411.25" y2="1207.01" xlink:href="#Blanc_Noir"/>
+    <linearGradient id="Dégradé_sans_nom_27" data-name="Dégradé sans nom 27" x1="464.76" y1="1188.94" x2="117.2" y2="1188.94" gradientTransform="translate(1283.0121 -107.5014) rotate(90)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadce0"/>
+      <stop offset=".05" stop-color="#d0d2d6"/>
+      <stop offset=".13" stop-color="#b6b8bd"/>
+      <stop offset=".23" stop-color="#8c8e94"/>
+      <stop offset=".35" stop-color="#53545d"/>
+      <stop offset=".47" stop-color="#141520"/>
+      <stop offset="1" stop-color="#00000c"/>
+    </linearGradient>
+    <linearGradient id="Dégradé_sans_nom_228" data-name="Dégradé sans nom 228" x1="94.07" y1="9.69" x2="94.07" y2="357.26" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dadce0"/>
+      <stop offset="1" stop-color="#00000c"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-17">
+    <g id="Calque_2" data-name="Calque 2">
+      <g id="Calque_4" data-name="Calque 4">
+        <g>
+          <path class="cls-3" d="M155.13,351.14V15.81c-6.18-6.17-9.64-9.63-15.82-15.81H48.83c-6.17,6.18-9.63,9.64-15.81,15.81v335.33c6.18,6.18,9.64,9.64,15.81,15.81h90.48C145.49,360.78,148.95,357.32,155.13,351.14Z"/>
+          <g class="cls-5">
+            <path class="cls-19" d="M155.13,351.14V15.81c-6.18-6.17-9.64-9.63-15.82-15.81H48.83c-6.17,6.18-9.63,9.64-15.81,15.81v335.33c6.18,6.18,9.64,9.64,15.81,15.81h90.48C145.49,360.78,148.95,357.32,155.13,351.14Z"/>
+          </g>
+          <g class="cls-4">
+            <path class="cls-16" d="M155.13,351.14V15.81c-6.18-6.17-9.64-9.63-15.82-15.81H48.83c-6.17,6.18-9.63,9.64-15.81,15.81v335.33c6.18,6.18,9.64,9.64,15.81,15.81h90.48C145.49,360.78,148.95,357.32,155.13,351.14Z"/>
+          </g>
+          <g class="cls-22">
+            <g>
+              <polygon class="cls-7" points="15.03 214.43 26.31 192.21 184.55 296.14 173.27 318.36 15.03 214.43"/>
+              <polygon class="cls-11" points="7.31 229.65 12.55 219.33 170.79 323.25 165.55 333.57 7.31 229.65"/>
+              <polygon class="cls-12" points="0 247.31 7.82 231.89 166.07 335.82 158.24 351.23 0 247.31"/>
+            </g>
+            <g>
+              <polygon class="cls-9" points="15.03 214.43 26.31 192.21 184.55 296.14 173.27 318.36 15.03 214.43"/>
+              <polygon class="cls-10" points="7.31 229.65 12.55 219.33 170.79 323.25 165.55 333.57 7.31 229.65"/>
+              <polygon class="cls-8" points="0 247.31 7.82 231.89 166.07 335.82 158.24 351.23 0 247.31"/>
+            </g>
+          </g>
+          <path class="cls-2" d="M148.07,341.45V25.51c-6.18-6.18-9.64-9.64-15.81-15.82H55.89c-6.17,6.18-9.64,9.64-15.81,15.82v315.94c6.17,6.17,9.64,9.63,15.81,15.81h76.37C138.43,351.08,141.89,347.62,148.07,341.45Z"/>
+          <path class="cls-1" d="M148.07,341.45V25.51c-6.18-6.18-9.64-9.64-15.81-15.82H55.89c-6.17,6.18-9.64,9.64-15.81,15.82v315.94c6.17,6.17,9.64,9.63,15.81,15.81h76.37C138.43,351.08,141.89,347.62,148.07,341.45Z"/>
+          <path class="cls-21" d="M131.3,12.02l9.39,9.39,5.06,5.06v314.01l-5.06,5.06-9.39,9.4H56.85l-3.5-3.5-10.95-10.96V26.47l10.95-10.95,3.5-3.5H131.3ZM132.26,9.69H55.89c-6.17,6.18-9.64,9.64-15.81,15.82v315.94c6.17,6.17,9.64,9.63,15.81,15.81h76.37c6.17-6.18,9.63-9.64,15.81-15.81V25.51C141.89,19.33,138.43,15.87,132.26,9.69H132.26Z"/>
+          <g class="cls-13">
+            <path class="cls-20" d="M131.3,12.02l9.39,9.39,5.06,5.06v314.01l-5.06,5.06-9.39,9.4H56.85l-3.5-3.5-10.95-10.96V26.47l10.95-10.95,3.5-3.5H131.3ZM132.26,9.69H55.89c-6.17,6.18-9.64,9.64-15.81,15.82v315.94c6.17,6.17,9.64,9.63,15.81,15.81h76.37c6.17-6.18,9.63-9.64,15.81-15.81V25.51C141.89,19.33,138.43,15.87,132.26,9.69H132.26Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
