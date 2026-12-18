@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://84vls44lxuax"]
+
+[ext_resource type="Script" uid="uid://dbm8mcclk2g0b" path="res://_Scripts/Base.gd" id="1_7762o"]
+[ext_resource type="PackedScene" uid="uid://clwixjoojd46q" path="res://3D_Assets/Base/base_rebuild.tscn" id="2_y7ljv"]
+[ext_resource type="PackedScene" uid="uid://cd8f3n3iwxvj6" path="res://_Scenes/Game_scenes/Damageable.tscn" id="3_si8j6"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_paa24"]
+size = Vector3(2.5, 1.5, 2.5)
+
+[node name="BaseGpe" type="StaticBody3D" unique_id=64279228]
+script = ExtResource("1_7762o")
+
+[node name="base_rebuild" parent="." unique_id=1640741949 instance=ExtResource("2_y7ljv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 0, 0)
+
+[node name="Damageable" parent="." unique_id=155349158 instance=ExtResource("3_si8j6")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=217743758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+shape = SubResource("BoxShape3D_paa24")
+
+[editable path="Damageable"]

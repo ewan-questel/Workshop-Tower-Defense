@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://xb8pyx6cjeqp" path="res://3D_Assets/Ennemis/Drone_1/Drone_1.glb" id="1_j3hpr"]
 
 [node name="Drone_1" unique_id=1376925457 instance=ExtResource("1_j3hpr")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
 [node name="Plane" parent="." index="0" unique_id=1732740784]
 transform = Transform3D(6.0105416e-16, -1.0084015e-08, -0.2306954, -0.2306954, -1.3750517e-08, 0, 1.3750517e-08, -0.2306954, 1.0084015e-08, -0.009359658, 2.563741, 0.6562129)

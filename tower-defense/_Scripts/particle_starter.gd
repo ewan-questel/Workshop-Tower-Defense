@@ -16,7 +16,8 @@ func _process(delta: float) -> void:
 		look_at(towers_target.global_position, Vector3.UP, false)
 		
 func _ready() -> void:
-	$"../../../AttackBehavior".on_attack_started.connect(start_particle)
+	#$"../../../AttackBehavior".on_attack_started.connect(start_particle)
+	pass
 
 
 func _on_attack_behavior_on_target_selected(target: Node3D) -> void:
