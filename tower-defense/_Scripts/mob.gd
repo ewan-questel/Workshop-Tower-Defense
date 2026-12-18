@@ -2,11 +2,6 @@ extends CharacterBody3D
 
 @export var points : int = 100
 @export var moveSpeed = 1
-@onready var BasePosition =$"../Base"
-@onready var Base = get_parent().get_parent().get_node("Base")
-
-func _ready() -> void:
-	pass
 
 func _physics_process(delta: float) -> void:
 	var direction = (Base.global_position - global_position).normalized() * moveSpeed

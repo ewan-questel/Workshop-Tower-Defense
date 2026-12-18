@@ -86,16 +86,15 @@ colors = PackedColorArray(1, 0, 1, 1, 1, 1, 1, 1)
 gradient = SubResource("Gradient_dsnph")
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_ous7h"]
-direction = Vector3(0, 0, 1)
+direction = Vector3(0, 0, -1)
 spread = 0.0
-initial_velocity_min = -25.0
-initial_velocity_max = -25.0
+initial_velocity_min = 25.0
+initial_velocity_max = 25.0
 gravity = Vector3(0, 0, 0)
 scale_min = 5.0
 scale_max = 5.0
 color = Color(1, 0, 1, 1)
 color_ramp = SubResource("GradientTexture1D_co7r7")
-collision_mode = 2
 
 [node name="Mitraillette" type="Node3D" unique_id=1419036821]
 script = ExtResource("1_p3kv1")
@@ -110,7 +109,7 @@ shape = SubResource("BoxShape3D_kvad8")
 [node name="Mitraillette_1" parent="CharacterBody3D" unique_id=1056212508 instance=ExtResource("2_hvyoo")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Canon" parent="CharacterBody3D/Mitraillette_1" index="0" unique_id=2010788962 node_paths=PackedStringArray("particle")]
+[node name="Canon" parent="CharacterBody3D/Mitraillette_1" index="0" unique_id=1914136754 node_paths=PackedStringArray("particle")]
 mesh = SubResource("ArrayMesh_hdfhu")
 script = ExtResource("3_hvyoo")
 particle = NodePath("GPUParticles3D")
@@ -128,6 +127,7 @@ draw_pass_1 = ExtResource("4_hdfhu")
 attack_speed = 0.6
 
 [connection signal="Destroyed" from="CharacterBody3D" to="CharacterBody3D" method="_on_destroyed"]
+[connection signal="on_attack_started" from="AttackBehavior" to="CharacterBody3D/Mitraillette_1/Canon" method="start_particle"]
 [connection signal="on_target_selected" from="AttackBehavior" to="CharacterBody3D/Mitraillette_1/Canon" method="set_target"]
 
 [editable path="CharacterBody3D/Mitraillette_1"]

@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://cbo0lp3ou2o8h"]
 
-[ext_resource type="PackedScene" uid="uid://bwwmdm4o22707" path="res://_Scenes/Base.tscn" id="1_asnbu"]
+[ext_resource type="PackedScene" uid="uid://bwwmdm4o22707" path="res://_Scenes/Game_scenes/Base.tscn" id="1_asnbu"]
 [ext_resource type="Script" uid="uid://d1k7ulfuhbm4c" path="res://_Scripts/main.gd" id="1_sujml"]
-[ext_resource type="PackedScene" uid="uid://cgd8v52c4aer5" path="res://_Scenes/tourelles.tscn" id="2_7k0l4"]
-[ext_resource type="PackedScene" uid="uid://b3p30nikrm20e" path="res://_Scenes/mobs.tscn" id="3_7k0l4"]
+[ext_resource type="PackedScene" uid="uid://cgd8v52c4aer5" path="res://_Scenes/Tourelles/tourelles.tscn" id="2_7k0l4"]
+[ext_resource type="PackedScene" uid="uid://b3p30nikrm20e" path="res://_Scenes/Mobs/mobs.tscn" id="3_7k0l4"]
 [ext_resource type="PackedScene" uid="uid://cac6p04isak3j" path="res://_Scenes/mortier.tscn" id="5_0k82g"]
 
 [node name="Main" type="Node3D" unique_id=345716235]
@@ -16,12 +16,13 @@ transform = Transform3D(0.99845386, 0, 0.055587053, 0, 1, 0, -0.055587053, 0, 0.
 
 [node name="Mobs" parent="." unique_id=1041106381 instance=ExtResource("3_7k0l4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0108614, -4.7683716e-07, -21.983948)
+visible = false
 
 [node name="Mortier2" parent="." unique_id=455750649 instance=ExtResource("5_0k82g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.428307, 0, -8.349655)
 
 [node name="AttackBehavior" parent="Mortier2" index="3" unique_id=1803615014]
-attack_speed = 1
+attack_speed = 1.0
 
 [node name="GPUParticles3D" parent="Mortier2" index="4" unique_id=753606957]
 transform = Transform3D(0.51092154, 0, 0, 0, 0.3042282, 0, 0, 0, 0.44546595, 0.18799782, 0.15897894, -0.2016697)
