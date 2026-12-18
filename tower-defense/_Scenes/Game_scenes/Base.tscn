@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://bwwmdm4o22707"]
+
+[ext_resource type="Script" uid="uid://dbm8mcclk2g0b" path="res://_Scripts/Base.gd" id="1_8ds3o"]
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_iqmiw"]
+[ext_resource type="PackedScene" uid="uid://clwixjoojd46q" path="res://3D_Assets/Base/base_rebuild.tscn" id="3_xkpwp"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_7oqxs"]
+size = Vector3(0.4746399, 0.23779297, 1.8114624)
+
+[node name="Base" type="StaticBody3D" unique_id=1775123182]
+collision_layer = 8
+collision_mask = 2
+script = ExtResource("1_8ds3o")
+metadata/_custom_type_script = "uid://dbm8mcclk2g0b"
+
+[node name="Damageable" type="Node3D" parent="." unique_id=1188697429]
+script = ExtResource("2_iqmiw")
+HP = 50
+metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2105715825]
+transform = Transform3D(6.23233, 0, 0, 0, 5.7774615, 0, 0, 0, 1.4909276, -0.16192412, 0.68422866, 0.034576416)
+shape = SubResource("BoxShape3D_7oqxs")
+
+[node name="base_rebuild" parent="." unique_id=1640741949 instance=ExtResource("3_xkpwp")]

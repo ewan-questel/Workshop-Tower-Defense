@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://c511lawh2gu5e"]
+
+[ext_resource type="Script" uid="uid://dcup47ktf02y0" path="res://_Scripts/mob.gd" id="1_mdyh0"]
+[ext_resource type="PackedScene" uid="uid://bbxtjjhtmwl3w" path="res://_Scenes/Game_scenes/AttackBehavior.tscn" id="2_i7cso"]
+[ext_resource type="Script" uid="uid://3fxrdrw8ny0t" path="res://_Scripts/Damageable.gd" id="2_wjmrd"]
+[ext_resource type="PackedScene" uid="uid://dik2bbd0j4cco" path="res://3D_Assets/Ennemis/Mini_justicier/mini_justicier_3.tscn" id="3_i7cso"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_i7cso"]
+radius = 3.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kvad8"]
+
+[node name="Mini justicier" type="CharacterBody3D" unique_id=1041106381]
+collision_layer = 2
+collision_mask = 12
+script = ExtResource("1_mdyh0")
+points = 5
+moveSpeed = 10
+metadata/_custom_type_script = "uid://dcup47ktf02y0"
+
+[node name="AttackBehavior" parent="." unique_id=1803615014 instance=ExtResource("2_i7cso")]
+damage = 2
+
+[node name="Area3D" parent="AttackBehavior" index="0" unique_id=300022010]
+collision_mask = 12
+
+[node name="CollisionShape3D" parent="AttackBehavior/Area3D" index="0" unique_id=1552289051]
+shape = SubResource("CylinderShape3D_i7cso")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=614242232]
+shape = SubResource("BoxShape3D_kvad8")
+
+[node name="Damageable" type="Node3D" parent="." unique_id=1059040276]
+script = ExtResource("2_wjmrd")
+HP = 16
+metadata/_custom_type_script = "uid://3fxrdrw8ny0t"
+
+[node name="mini_justicier3" parent="." unique_id=1164345079 instance=ExtResource("3_i7cso")]
+
+[connection signal="onDeath" from="Damageable" to="." method="_on_damageable_on_death"]
+
+[editable path="AttackBehavior"]
+[editable path="mini_justicier3"]

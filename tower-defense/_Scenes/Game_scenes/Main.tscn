@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://buk4pb1a7h1hb"]
+
+[ext_resource type="PackedScene" uid="uid://civbd5klvepas" path="res://_Scenes/Mobs/Mecha.tscn" id="2_ene1h"]
+[ext_resource type="PackedScene" uid="uid://o820muls5v3a" path="res://_Scenes/Tourelles/Mitraillette.tscn" id="3_y34cy"]
+[ext_resource type="PackedScene" uid="uid://c511lawh2gu5e" path="res://_Scenes/Mobs/Mini_justicier.tscn" id="4_ene1h"]
+[ext_resource type="PackedScene" uid="uid://84vls44lxuax" path="res://_Scenes/BaseGPE.tscn" id="4_y34cy"]
+[ext_resource type="PackedScene" uid="uid://bt1ccyw0sh3xw" path="res://_Scenes/Mobs/Gros_Robot.tscn" id="5_y34cy"]
+
+[node name="Main" type="Node3D" unique_id=1615373763]
+
+[node name="Mecha2" parent="." unique_id=930717523 instance=ExtResource("2_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.33444, 0, -19.432158)
+moveSpeed = 5
+
+[node name="Mecha3" parent="." unique_id=1531349185 instance=ExtResource("2_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.280544, 1.9073486e-06, 2.5562382)
+moveSpeed = 5
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=566476318]
+transform = Transform3D(1, 0, 0, 0, 0.5902396, 0.80722815, 0, -0.80722815, 0.5902396, -4.740962, 15.20101, 8.376783)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1129281595]
+transform = Transform3D(1, 0, 0, 0, 0.17329025, 0.9848708, 0, -0.9848708, 0.17329025, -7.2788944, 23.73195, 0)
+
+[node name="Mitraillette" parent="." unique_id=1419036821 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.366551, 0, -3.557067)
+
+[node name="Mitraillette3" parent="." unique_id=183508277 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.271387, 0, -7.954401)
+
+[node name="Mobs" parent="." unique_id=1041106381 instance=ExtResource("4_ene1h")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22.400478, 0, -14.460149)
+
+[node name="Mitraillette2" parent="." unique_id=1912511616 instance=ExtResource("3_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.1452503, 0, -18.777994)
+
+[node name="BaseGpe" parent="." unique_id=64279228 instance=ExtResource("4_y34cy")]
+
+[node name="Gros_robot" parent="." unique_id=1066192470 instance=ExtResource("5_y34cy")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.729355, 0, -16.790695)

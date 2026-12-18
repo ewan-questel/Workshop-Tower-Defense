@@ -1,8 +1,7 @@
 [gd_scene format=3 uid="uid://dl6vmwb11v1fw"]
 
 [ext_resource type="PackedScene" uid="uid://ck5vvgcgnsho4" path="res://3D_Assets/Tourettes/Mitrailleuse/Mitrailleuse_1/Mitraillette_1.glb" id="1_cchao"]
+[ext_resource type="Script" uid="uid://cn5cmdo5fixhs" path="res://_Scripts/Tourelle.gd" id="2_bkg4f"]
 
 [node name="Mitraillette_1" unique_id=1056212508 instance=ExtResource("1_cchao")]
-
-[node name="Canon" parent="." index="0" unique_id=1914136754]
-transform = Transform3D(-0.5, 0, -4.371139e-08, 0, 0.12831824, 0, 4.371139e-08, 0, -0.5, 0.0011861324, 0.3108483, -0.010048807)
+script = ExtResource("2_bkg4f")

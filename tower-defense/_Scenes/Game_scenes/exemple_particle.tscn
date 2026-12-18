@@ -32,9 +32,12 @@ vertex_color_use_as_albedo = true
 
 [sub_resource type="SphereMesh" id="SphereMesh_ous7h"]
 material = SubResource("StandardMaterial3D_ary2h")
+radius = 0.05
+height = 0.1
 
 [node name="GPUParticles3D" type="GPUParticles3D" unique_id=753606957]
 amount = 10
-lifetime = 10.0
+amount_ratio = 0.5
+lifetime = 5.0
 process_material = SubResource("ParticleProcessMaterial_7oqxs")
 draw_pass_1 = SubResource("SphereMesh_ous7h")
