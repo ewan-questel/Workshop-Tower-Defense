@@ -2,4 +2,15 @@
 
 [ext_resource type="PackedScene" uid="uid://c4ikbs23u5nq7" path="res://3D_Assets/Ennemis/Gros_robot/gros_robot.glb" id="1_4vjld"]
 
+[sub_resource type="Animation" id="Animation_4vjld"]
+resource_name = "walk_robot"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_45so7"]
+_data = {
+&"walk_robot": SubResource("Animation_4vjld")
+}
+
 [node name="gros_robot" unique_id=1124919700 instance=ExtResource("1_4vjld")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." index="1" unique_id=1526973257]
+libraries/ = SubResource("AnimationLibrary_45so7")
